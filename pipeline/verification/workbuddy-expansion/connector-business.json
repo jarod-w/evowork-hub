@@ -1,0 +1,92 @@
+[
+  {
+    "id": "efunds",
+    "tool": "search_market_news",
+    "arguments": {
+      "page": 1,
+      "page_size": 1
+    },
+    "rpcError": null,
+    "isError": false,
+    "contentBlocks": 1,
+    "contentShape": [
+      {
+        "type": "dict",
+        "keys": [
+          "total",
+          "page",
+          "page_size",
+          "news",
+          "meta",
+          "warnings",
+          "message"
+        ],
+        "size": 7
+      }
+    ]
+  },
+  {
+    "id": "oneaix-sea-rate-connector",
+    "tool": "cvt_port_to_code",
+    "arguments": {
+      "port_name": "上海"
+    },
+    "rpcError": null,
+    "isError": false,
+    "contentBlocks": 1,
+    "contentShape": [
+      {
+        "type": "dict",
+        "keys": [
+          "port",
+          "suggest",
+          "shortlist"
+        ],
+        "size": 3
+      }
+    ]
+  },
+  {
+    "id": "xq-fund-data",
+    "tool": "search_funds",
+    "arguments": {
+      "query": "兴全",
+      "page": 1,
+      "page_size": 1
+    },
+    "rpcError": null,
+    "isError": false,
+    "contentBlocks": 1,
+    "contentShape": [
+      {
+        "type": "dict",
+        "keys": [
+          "status",
+          "data",
+          "trace_id",
+          "retrieved_at"
+        ],
+        "size": 4
+      }
+    ]
+  },
+  {
+    "id": "youzan-content-search",
+    "tool": "search_youzan_content",
+    "arguments": {
+      "query": "零售,会员复购",
+      "content_types": [
+        "case"
+      ]
+    },
+    "rpcError": null,
+    "isError": false,
+    "contentBlocks": 1,
+    "contentShape": [
+      {
+        "type": "text",
+        "characters": 4260
+      }
+    ]
+  }
+]

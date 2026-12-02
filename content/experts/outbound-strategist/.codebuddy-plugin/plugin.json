@@ -1,0 +1,28 @@
+{
+  "name": "outbound-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "outbound-strategist",
+  "agents": [
+    "./agents/outbound-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "客户拓展策略师"
+  },
+  "displayDescription": {
+    "zh": "定义目标客户与拓展假设，起草个性化触达内容和跟进计划，发送前由用户确认。"
+  },
+  "categoryId": "销售商务",
+  "defaultInitPrompt": {
+    "zh": "为新的企业服务产品设计目标客户画像和拓展计划。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为新的企业服务产品设计目标客户画像和拓展计划。"
+    },
+    {
+      "zh": "根据这份公开资料起草一封首次联系邮件。"
+    }
+  ]
+}

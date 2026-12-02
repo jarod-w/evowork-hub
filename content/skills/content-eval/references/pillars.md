@@ -1,22 +1,7 @@
-# Content Pillars — B2B Marketing Company
+# 选择与当前场景有关的内容方向
 
-Define your three core messaging pillars below. Every content idea must connect
-to at least one pillar. Ideas that don't clearly serve a pillar get killed.
+优先使用用户或项目内容 brief 明确提供的受众、目标和支柱。没有固定品牌支柱时，先从素材本身选择需要的方向，例如问题解释、操作指导、决策支持、团队协作；这些是可选视角，不要求每个任务覆盖全部方向。
 
-## Pillar 1: Unified Platform (Product)
-**Core message:** Your company needs one integrated marketing intelligence layer, not dozens of disconnected tools.
-**Audience:** CMOs, VPs of Marketing evaluating martech stacks
-**Proof points:** Average martech spend waste, tool consolidation ROI, unified data advantages
-**Content angle:** Problem-aware (your stack is fragmented) → Solution (one platform that connects everything)
+每个候选说明：目标读者、读者要完成的事、素材中的支持证据、阅读后可采取的动作。不要将技术培训或内部流程素材按营销采购意图打低分；也不要用组织未提供的“AI 平台”“创始人品牌”等假定来强行关联。
 
-## Pillar 2: Embedded Delivery (Service Model)
-**Core message:** The future isn't agencies selling hours. It's AI-powered specialists embedded in your business, delivering outcomes.
-**Audience:** CEOs and CMOs evaluating agency and consulting relationships
-**Proof points:** Outcome-based pricing, embedded team model, services-as-software trend
-**Content angle:** Industry disruption → new delivery model → your company is building it
-
-## Pillar 3: Force Multiplier (Aspiration)
-**Core message:** One great marketer with AI tools can outperform a team of 10 without them.
-**Audience:** Individual marketers, marketing leaders building lean teams
-**Proof points:** AI agents handling operational tasks, productivity metrics, A-player amplification
-**Content angle:** Identity/aspiration → "become this person" → your platform is how
+如果用户确实是 B2B 营销团队，可采用其真实产品和购买旅程作为支柱；先核对背景，而不是使用别人的品牌主张。

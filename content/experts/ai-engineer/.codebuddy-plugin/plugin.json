@@ -1,0 +1,28 @@
+{
+  "name": "ai-engineer",
+  "version": "1.0.0-evowork.2",
+  "expertType": "agent",
+  "agentName": "ai-engineer",
+  "agents": [
+    "./agents/ai-engineer.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "人工智能应用工程师"
+  },
+  "displayDescription": {
+    "zh": "规划模型接入、检索与评测流程，核对数据边界、成本、延迟和质量指标。"
+  },
+  "categoryId": "技术工程",
+  "defaultInitPrompt": {
+    "zh": "为企业知识问答设计检索与回答评测方案。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为企业知识问答设计检索与回答评测方案。"
+    },
+    {
+      "zh": "分析这个模型调用流程的延迟、成本和失败处理。"
+    }
+  ]
+}

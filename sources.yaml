@@ -9,12 +9,68 @@
 #   commit    钉死的完整提交号
 #   include   只采集这些路径（glob），不写表示整个仓库
 #   exclude   明确排除的路径（glob）。用来挡掉同一仓库里许可不同的部分
-#   kinds     这个上游提供哪几类条目：skill / connector（专家只收我们自己写的，CLAUDE.md H7）
+#   kinds     这个上游提供哪几类条目：skill / connector / expert
 #   note      为什么收、要注意什么
 #
 # 首批候选见 13 §7.2。下面是格式示例，全部注释掉；落到实处时逐个核对许可与提交，再取消注释。
 
 sources:
+  - id: workbuddy-curated
+    repo: https://github.com/infometa/workbuddyskills
+    commit: e5ee2e42fa57a880168f5035e812dd9c78bcb62d
+    include:
+      - experts/product-management/skills/feature-spec/**
+      - experts/product-management/skills/roadmap-management/**
+      - experts/product-management/skills/stakeholder-comms/**
+      - experts/product-management/skills/user-research-synthesis/**
+      - experts/product-management/skills/competitive-analysis/**
+      - experts/product-management/skills/metrics-tracking/**
+      - experts/finance/skills/journal-entry-prep/**
+      - experts/finance/skills/reconciliation/**
+      - experts/finance/skills/financial-statements/**
+      - experts/finance/skills/variance-analysis/**
+      - experts/finance/skills/close-management/**
+      - experts/finance/skills/audit-support/**
+      - connectors/efunds/mcp.json
+      - connectors/youzan-content-search/mcp.json
+      - connectors/oneaix-sea-rate-connector/mcp.json
+      - connectors/xq-fund-data/mcp.json
+    kinds: [skill, connector]
+    note: >-
+      逐个核对 product-management 和 finance 包的 Apache-2.0 LICENSE，只导入列出的十二个独立技能，
+      原许可随包保留，无上游 NOTICE。归档根声明不作为再分发授权，其他条目不因此放行。
+      连接器仅用于发现公开端点，由 EvoWork 自写 HTTP 记录，不复制服务代码或未授权技能。
+      专家候选改从 agency-agents 的 MIT 原始角色导入；明细和验证见 pipeline/workbuddy-expansion.md。
+
+  - id: agency-agents-curated
+    repo: https://github.com/msitarzewski/agency-agents
+    commit: 8ae6164602c95ca78828b148b9052460ee426885
+    include:
+      - design/design-brand-guardian.md
+      - design/design-ui-designer.md
+      - engineering/engineering-backend-architect.md
+      - engineering/engineering-frontend-developer.md
+      - engineering/engineering-software-architect.md
+      - engineering/engineering-ai-engineer.md
+      - product/product-trend-researcher.md
+      - marketing/marketing-content-creator.md
+      - marketing/marketing-social-media-strategist.md
+      - marketing/marketing-growth-hacker.md
+      - marketing/marketing-bilibili-content-strategist.md
+      - marketing/marketing-douyin-strategist.md
+      - marketing/marketing-zhihu-strategist.md
+      - marketing/marketing-short-video-editing-coach.md
+      - sales/sales-discovery-coach.md
+      - sales/sales-proposal-strategist.md
+      - sales/sales-outbound-strategist.md
+      - specialized/supply-chain-strategist.md
+      - support/support-executive-summary-generator.md
+      - security/security-compliance-auditor.md
+    kinds: [expert]
+    note: >-
+      WorkBuddy 专家目录中发现的二十个独立单人角色，取自此提交的 MIT 原始正文并保留 LICENSE。
+      自写中文清单和示例，转换为现有专家 TOML；不携带团队编排、额外技能、工具权限或模型设置。
+
   - id: open-kimi-ppt
     repo: https://github.com/acnlie/open-kimi-ppt-skill
     commit: c32890fe0985bdf668f2722fed30f1010bdf24c9

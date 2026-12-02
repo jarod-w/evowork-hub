@@ -53,6 +53,12 @@ jobs:
           npm_config_registry: https://registry.npmjs.org
         run: pnpm install --frozen-lockfile
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install local workflow test dependencies
+        run: python3 -m pip install --disable-pip-version-check python-pptx==1.0.2
+
       - name: Typecheck and tests
         env:
           EVOWORK_DIR: ${{ github.workspace }}/evowork-src

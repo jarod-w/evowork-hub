@@ -1,0 +1,28 @@
+{
+  "name": "brand-guardian",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "brand-guardian",
+  "agents": [
+    "./agents/brand-guardian.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "品牌规范顾问"
+  },
+  "displayDescription": {
+    "zh": "核对视觉与文案是否符合品牌规范，给出有依据的修改建议和可复用规则。"
+  },
+  "categoryId": "产品设计",
+  "defaultInitPrompt": {
+    "zh": "检查这份品牌规范在网页和演示稿中的使用是否一致。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "检查这份品牌规范在网页和演示稿中的使用是否一致。"
+    },
+    {
+      "zh": "为新的产品系列整理命名、色彩和语气的使用边界。"
+    }
+  ]
+}

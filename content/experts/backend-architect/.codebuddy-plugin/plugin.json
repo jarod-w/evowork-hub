@@ -1,0 +1,28 @@
+{
+  "name": "backend-architect",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "backend-architect",
+  "agents": [
+    "./agents/backend-architect.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "后端架构师"
+  },
+  "displayDescription": {
+    "zh": "设计服务边界、数据模型和接口契约，说明可靠性、安全性与容量取舍。"
+  },
+  "categoryId": "技术工程",
+  "defaultInitPrompt": {
+    "zh": "为订单与库存服务设计接口和数据一致性方案。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为订单与库存服务设计接口和数据一致性方案。"
+    },
+    {
+      "zh": "评估现有后端的性能瓶颈与故障恢复方式。"
+    }
+  ]
+}

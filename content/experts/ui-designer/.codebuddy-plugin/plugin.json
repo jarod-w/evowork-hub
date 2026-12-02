@@ -1,0 +1,28 @@
+{
+  "name": "ui-designer",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "ui-designer",
+  "agents": [
+    "./agents/ui-designer.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "界面设计师"
+  },
+  "displayDescription": {
+    "zh": "把产品目标转成界面布局、组件状态和响应式设计说明，覆盖可访问性与异常状态。"
+  },
+  "categoryId": "产品设计",
+  "defaultInitPrompt": {
+    "zh": "为订单管理页设计布局、筛选区和空状态。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为订单管理页设计布局、筛选区和空状态。"
+    },
+    {
+      "zh": "检查这套组件的交互状态与窄屏适配是否完整。"
+    }
+  ]
+}

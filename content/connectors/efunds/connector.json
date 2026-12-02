@@ -1,0 +1,4 @@
+{
+  "transport": "http",
+  "url": "https://sc.efunds.com.cn/api/csai-mcp-service/mcp/"
+}

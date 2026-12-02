@@ -1,0 +1,28 @@
+{
+  "name": "trend-researcher",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "trend-researcher",
+  "agents": [
+    "./agents/trend-researcher.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "趋势研究员"
+  },
+  "displayDescription": {
+    "zh": "从公开证据识别行业和用户趋势，区分事实、假设与噪声，并提出后续验证。"
+  },
+  "categoryId": "产品设计",
+  "defaultInitPrompt": {
+    "zh": "研究协作工具的使用趋势，注明来源和时间。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "研究协作工具的使用趋势，注明来源和时间。"
+    },
+    {
+      "zh": "把这些行业信号整理成值得验证的产品机会。"
+    }
+  ]
+}

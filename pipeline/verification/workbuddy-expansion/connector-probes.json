@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "135ai-editor",
+    "url": "https://www.135editor.com/ai_html_mcp/mcp",
+    "checkedAt": "2026-11-25T13:35:28.907409+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "21cnjy-edu-resource",
+    "url": "https://mcp.21cnjy.com/mcp",
+    "checkedAt": "2026-11-25T13:35:28.907730+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "58pic-qiantu-ai",
+    "url": "https://mcp.58pic.com/mcp",
+    "checkedAt": "2026-11-25T13:35:28.907880+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "canva",
+    "url": "https://mcp.canva.cn/mcp",
+    "checkedAt": "2026-11-25T13:35:28.907983+00:00",
+    "status": "rejected",
+    "reason": "HTTP 403",
+    "oauth": false
+  },
+  {
+    "id": "caoliao-qrcode",
+    "url": "https://open.cli.im/mcp",
+    "checkedAt": "2026-11-25T13:35:28.908082+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "carbonstop-ccdb",
+    "url": "https://gateway.carbonstop.com/mcp/ccdb",
+    "checkedAt": "2026-11-25T13:35:28.908177+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "cnki-edu",
+    "url": "https://gateway.cnki.net/yxrouter/yanxue-mcp-edu/mcpedu/mcp/edu",
+    "checkedAt": "2026-11-25T13:35:28.908299+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "contractkit-template",
+    "url": "https://mcp.fatianshi.cn/v1/template",
+    "checkedAt": "2026-11-25T13:35:28.908411+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "cue-parser",
+    "url": "https://mcpwxx.cuecue.cn/api/omni-reader/mcp/",
+    "checkedAt": "2026-11-25T13:35:28.908578+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "datahub",
+    "url": "https://mcp-v2.bazhuayu.com/",
+    "checkedAt": "2026-11-25T13:35:28.908688+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "dnb-longyicha-workbuddy",
+    "url": "https://mcp.dnbservice.com.cn/v1/company",
+    "checkedAt": "2026-11-25T13:35:28.908783+00:00",
+    "status": "rejected",
+    "reason": "HTTP 403",
+    "oauth": false
+  },
+  {
+    "id": "dxy-medical-search",
+    "url": "https://ai.dxy.cn/api/cm/mcp",
+    "checkedAt": "2026-11-25T13:35:28.909097+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "efunds",
+    "url": "https://sc.efunds.com.cn/api/csai-mcp-service/mcp/",
+    "checkedAt": "2026-11-25T13:35:29.023246+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 18
+  },
+  {
+    "id": "ezjoin-meeting",
+    "url": "https://www.ezyjoin.cn/api/mcp/message",
+    "checkedAt": "2026-11-25T13:35:29.042634+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "fazhi-law",
+    "url": "https://api.fazhi.law/mcp?source=workbuddy",
+    "checkedAt": "2026-11-25T13:35:29.046658+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "flomo",
+    "url": "https://flomoapp.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.048862+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "fyopen-lawsearch",
+    "url": "https://api.cjbdi.com:8443/354347/mcp_law_service",
+    "checkedAt": "2026-11-25T13:35:29.065430+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "getnote",
+    "url": "https://openapi.biji.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.082902+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "gitlab-docs-mcp",
+    "url": "https://asmt.jihulab.net/mcp",
+    "checkedAt": "2026-11-25T13:35:29.102143+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "gongyi-open-mcp",
+    "url": "https://ssl.gongyi.qq.com/gygw-web/api/open/tob/mcp",
+    "checkedAt": "2026-11-25T13:35:29.114524+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "hanyi-fonts",
+    "url": "https://hanyi-mcp.hellofont.cn/mcp",
+    "checkedAt": "2026-11-25T13:35:29.162896+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "huatu-guokao-screening",
+    "url": "https://position.htexam.com/position-mcp/mcp",
+    "checkedAt": "2026-11-25T13:35:29.163257+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "huodongxing-pro",
+    "url": "https://openapi.huodongxing.com/organizer/v1/mcp",
+    "checkedAt": "2026-11-25T13:35:29.168990+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "ima-mcp",
+    "url": "https://ima.qq.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.184935+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": false
+  },
+  {
+    "id": "ipmaster-trademark",
+    "url": "https://ai.quandashi.com/mcp/ipmaster_platform",
+    "checkedAt": "2026-11-25T13:35:29.198508+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "jiandaoyun",
+    "url": "https://mcp.jiandaoyun.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.219704+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "jinshuju",
+    "url": "https://jinshuju.net/mcp",
+    "checkedAt": "2026-11-25T13:35:29.227015+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "jiushuyun",
+    "url": "https://work.jiushuyun.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.233952+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "k12-kg",
+    "url": "https://k12.ezquiz.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.237597+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "kdocs",
+    "url": "https://mcp-center.wps.cn/skill_hub/mcp",
+    "checkedAt": "2026-11-25T13:35:29.242840+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 238
+  },
+  {
+    "id": "kuaicha-search",
+    "url": "https://bizveris.kuaicha365.com/open/mcp?source=workbuddy",
+    "checkedAt": "2026-11-25T13:35:29.245672+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "paper-retrieval",
+    "url": "https://ai-research.dazd.cn/api/paperRetrieval/mcp",
+    "checkedAt": "2026-11-25T13:35:29.270423+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "patsnap-search",
+    "url": "https://connect.zhihuiya.com/2b0355/logic-mcp",
+    "checkedAt": "2026-11-25T13:35:29.295826+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "pixso",
+    "url": "https://pixso.cn/mcp",
+    "checkedAt": "2026-11-25T13:35:29.300802+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "pkulaw",
+    "url": "https://apim-gateway.pkulaw.com/mcp-law-agg/1.0.0/mcp",
+    "checkedAt": "2026-11-25T13:35:29.353336+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "qcc-company",
+    "url": "https://agent.qcc.com/mcp/company/stream",
+    "checkedAt": "2026-11-25T13:35:29.356848+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "qcc-legal",
+    "url": "https://agent.qcc.com/mcp/legal/stream",
+    "checkedAt": "2026-11-25T13:35:29.360418+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "qixinhuiyan-mcp",
+    "url": "https://mcp.qixin.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.373837+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "qveris",
+    "url": "https://mcp.qveris.cn/mcp",
+    "checkedAt": "2026-11-25T13:35:29.381034+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "rabbitvis",
+    "url": "https://rabbitvis.rabbitpre.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.403754+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tencent-news",
+    "url": "https://openapi.inews.qq.com/tencent-news-mcp",
+    "checkedAt": "2026-11-25T13:35:29.417280+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tencent-survey",
+    "url": "https://wj.qq.com/api/v2/mcp",
+    "checkedAt": "2026-11-25T13:35:29.420095+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tencent-weiyun",
+    "url": "https://www.weiyun.com/api/v3/mcpserver",
+    "checkedAt": "2026-11-25T13:35:29.460013+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tme-youshu-prd",
+    "url": "https://cd-mcp.tencentmusic.com/mcp/company-saas/company-saas-mcp-server/GxJXdVgAk",
+    "checkedAt": "2026-11-25T13:35:29.468127+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tradesparq-data-search",
+    "url": "https://mcp.tradesparq.com/mcp/data-search",
+    "checkedAt": "2026-11-25T13:35:29.475222+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "transmind",
+    "url": "https://open.dktalk.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.488936+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "wk-workbuddy",
+    "url": "https://mcp.wkinfo.com.cn/mcp-servers/integrated/",
+    "checkedAt": "2026-11-25T13:35:29.513279+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "xmind",
+    "url": "https://app.xmind.cn/api/mcp",
+    "checkedAt": "2026-11-25T13:35:29.535055+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "yi-bi-query",
+    "url": "https://mcp.yi-bi.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.539422+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "youzan-content-search",
+    "url": "https://www.youzan.com/_next/api/mcp",
+    "checkedAt": "2026-11-25T13:35:29.543002+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 2
+  },
+  {
+    "id": "yuandian-mcp",
+    "url": "https://open.chineselaw.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.546525+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "yunsu-office-connector",
+    "url": "https://mcp.yunsucoding.com/mcp",
+    "checkedAt": "2026-11-25T13:35:29.577034+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "yuntu-ft-workbench",
+    "url": "https://ft.tzyuntu.cn/api/mcp",
+    "checkedAt": "2026-11-25T13:35:29.586385+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 12
+  },
+  {
+    "id": "zhaopin-qiye-connector",
+    "url": "https://cgate.zhaopin.com/aimcp/mcp",
+    "checkedAt": "2026-11-25T13:35:29.596861+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "aholo-lux3d",
+    "url": "https://api.aholo3d.cn/lux3d-mcp/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999018+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "aimoderator",
+    "url": "https://aimoderator.cn/api/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999352+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "aiwho-warroom",
+    "url": "https://wr.aiwho.cn/api/v2/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999485+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": false
+  },
+  {
+    "id": "alora-srm",
+    "url": "https://mcp.yideamobile.com/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999593+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "atypica",
+    "url": "https://atypica.ai/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999728+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "beishujiang",
+    "url": "https://aibg.api.hnzsjkj.com/fame-bsj-api/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999829+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "biobuddy",
+    "url": "https://ai4s.tencent.com/biobuddy/mcp",
+    "checkedAt": "2026-11-25T13:36:11.999933+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "bizmuse-ai-music-video",
+    "url": "https://bizmuse.ai/api/mcp",
+    "checkedAt": "2026-11-25T13:36:12.000033+00:00",
+    "status": "rejected",
+    "reason": "HTTP 403",
+    "oauth": false
+  },
+  {
+    "id": "chuangkit",
+    "url": "https://gw.chuangkit.com/aigc/api/agent/mcp",
+    "checkedAt": "2026-11-25T13:36:12.000227+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "chuhaijiang",
+    "url": "https://mcp.gateway.chuhaijiang.com/mcp/oauth",
+    "checkedAt": "2026-11-25T13:36:12.000334+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "creatok",
+    "url": "https://www.creatok.ai/api/mcp",
+    "checkedAt": "2026-11-25T13:36:12.000437+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "dknowc-mcp",
+    "url": "https://mcp.dknowc.cn/s6/mcp",
+    "checkedAt": "2026-11-25T13:36:12.000536+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "dramabuddy",
+    "url": "https://aicomic.yuewen.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.100266+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "edu-next",
+    "url": "https://app.edunext.world/mcp",
+    "checkedAt": "2026-11-25T13:36:12.113728+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "fastmoss",
+    "url": "https://mcp.fastmoss.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.181780+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "fenbi-baokao-decision",
+    "url": "https://market-api.fenbi.com/workbuddy/mcp",
+    "checkedAt": "2026-11-25T13:36:12.196076+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "fosunwealth",
+    "url": "https://aiapi.fosunhanig.com/ai-fin-agent/mcp",
+    "checkedAt": "2026-11-25T13:36:12.241049+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "gangtise-mcp",
+    "url": "https://open.gangtise.com/application/open-mcp/",
+    "checkedAt": "2026-11-25T13:36:12.241290+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "gaodun-job",
+    "url": "https://apigateway.gaodun.com/dyson/mcp",
+    "checkedAt": "2026-11-25T13:36:12.246097+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "gravity-engine",
+    "url": "https://mcp.gravity-engine.com/user/mcp",
+    "checkedAt": "2026-11-25T13:36:12.247900+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "hefei-city-alerts",
+    "url": "https://workbuddy.idata.ah.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:12.256543+00:00",
+    "status": "rejected",
+    "reason": "HTTP 502",
+    "oauth": false
+  },
+  {
+    "id": "huilianyi",
+    "url": "https://mcp.huilianyi.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.294270+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "icosmo",
+    "url": "https://data.sappscie.com/v1/mcp",
+    "checkedAt": "2026-11-25T13:36:12.333075+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "jdy",
+    "url": "https://api.chowmein.cn/api/mcp",
+    "checkedAt": "2026-11-25T13:36:12.380101+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "jihua-ai-studio",
+    "url": "https://mcp.ijihua.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:12.388041+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "kiwi-merchant",
+    "url": "https://merchant.kiwi.harrylabsj.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.402206+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "leads-cloud-crm",
+    "url": "https://mcp.leadscloud.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.404385+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "lewo-hr-expert",
+    "url": "https://xinlecai.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:12.422232+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "libtv",
+    "url": "https://mcp.liblib.tv/mcp",
+    "checkedAt": "2026-11-25T13:36:12.427919+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "lingxi",
+    "url": "https://mcp.lingxi360.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.442201+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "looki",
+    "url": "https://open.looki.tech/mcp",
+    "checkedAt": "2026-11-25T13:36:12.454601+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "lxjy-wanxiang-app",
+    "url": "https://agent.wxlxjy.cn/api/workbuddy/mcp",
+    "checkedAt": "2026-11-25T13:36:12.493065+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "lynse",
+    "url": "https://www.lynse.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:12.497395+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "nova-ai",
+    "url": "https://mcp.shanhaix.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.501166+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "nowcoder-skills-oauth",
+    "url": "https://www.nowcoder.com/agent/mcp",
+    "checkedAt": "2026-11-25T13:36:12.599121+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "oneaix-sea-rate-connector",
+    "url": "https://agentic-api.excapp.com/public-api/v1/mcps/sea_rate/mcp",
+    "checkedAt": "2026-11-25T13:36:12.604473+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 2
+  },
+  {
+    "id": "orientfutures-mobile-knowledge-base",
+    "url": "https://commosmart.orientfutures.com/mcp/knowledge-base",
+    "checkedAt": "2026-11-25T13:36:12.613082+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 5
+  },
+  {
+    "id": "pharmcube",
+    "url": "https://mcp-openapi.pharmcube.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.630604+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "plaud",
+    "url": "https://mcp.plaud.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:12.631413+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "qibook-mcp",
+    "url": "https://datamcp.qibook.com/mcp/basic-ent-tools",
+    "checkedAt": "2026-11-25T13:36:12.640206+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": false
+  },
+  {
+    "id": "qingflow",
+    "url": "https://mcp.qingflow.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.681551+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "qlchat-mcp",
+    "url": "https://ai.qlchat.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.701627+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "recording-assistant",
+    "url": "https://api.iflyrecorder.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.768508+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "rhinobird",
+    "url": "https://www.lainuoniao.com/api/v1/explorer/mcp",
+    "checkedAt": "2026-11-25T13:36:12.776855+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "sales-coach",
+    "url": "https://mcp.omnimay.com/coach/mcp",
+    "checkedAt": "2026-11-25T13:36:12.823649+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "scnet",
+    "url": "https://api.scnet.cn/api/mcp/sc",
+    "checkedAt": "2026-11-25T13:36:12.825000+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "scnet-omni-ocr",
+    "url": "https://scnet-omni-ocr.ksai.scnet.cn:58043/mcp",
+    "checkedAt": "2026-11-25T13:36:12.833367+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "sealai-finance",
+    "url": "https://sealai.cc/api/mcp/finance/audit",
+    "checkedAt": "2026-11-25T13:36:12.837234+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "shanglv-mcp-gateway",
+    "url": "https://mcp-gateway.yql.net/mcp/",
+    "checkedAt": "2026-11-25T13:36:12.879573+00:00",
+    "status": "rejected",
+    "reason": "HTTP 403",
+    "oauth": false
+  },
+  {
+    "id": "shanjian-ai",
+    "url": "https://mcp-connector.shanjian.tv/mcp",
+    "checkedAt": "2026-11-25T13:36:12.899352+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "shopee-market-intelligence",
+    "url": "https://api.menglar.com/gateway/ai/mcp/shopee-service/mcp",
+    "checkedAt": "2026-11-25T13:36:12.914078+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "shuidi-credit",
+    "url": "https://aidata.shuidi.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:12.940520+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "sif-mcp",
+    "url": "https://mcp.sif.com/mcp",
+    "checkedAt": "2026-11-25T13:36:12.953736+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "smartsalary",
+    "url": "https://ai.smartsalary.cn/smartsalary-mcp/mcp",
+    "checkedAt": "2026-11-25T13:36:13.000195+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "sparkx-ai-mcp",
+    "url": "https://mcp.sparkx.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:13.016343+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "sumscope-data",
+    "url": "https://data-api.qeubee.cn/sumscope/common/mcp/stream",
+    "checkedAt": "2026-11-25T13:36:13.032984+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "suuntozh",
+    "url": "https://mcp.suunto.cn/open/mcp",
+    "checkedAt": "2026-11-25T13:36:13.056705+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tanyuan-assistant",
+    "url": "https://api.tanyuan.qq.com/wb/mcp",
+    "checkedAt": "2026-11-25T13:36:13.067715+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tapnow",
+    "url": "https://mcp.tapnow.media/api/agent-gateway/mcp/workbuddy/mcp",
+    "checkedAt": "2026-11-25T13:36:13.115178+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "teacher-assistant",
+    "url": "https://aiteach.qq.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.120636+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tencent-yaoxiang-bi",
+    "url": "https://data.eyao.qq.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.130834+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "ticnote",
+    "url": "https://voice-api.ticnote.cn/api/mcp-workbuddy/mcp",
+    "checkedAt": "2026-11-25T13:36:13.163127+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tongzhou-fin-research",
+    "url": "https://mcp-gateway.textmind-gz.com/mcp/tongzhou-research",
+    "checkedAt": "2026-11-25T13:36:13.177695+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tool4seller",
+    "url": "https://das-server.tool4seller.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:13.196204+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "touzhiwang-ashare-market",
+    "url": "https://mcp.touzhiwang.com/ashare_market/mcp",
+    "checkedAt": "2026-11-25T13:36:13.208256+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tripo-3d",
+    "url": "https://developers.tripo3d.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.247125+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "tuzheng",
+    "url": "https://mcp.tzqzz.com",
+    "checkedAt": "2026-11-25T13:36:13.269782+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "upkuajing",
+    "url": "https://mcp.upkuajing.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.284734+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "uten-game-report",
+    "url": "https://mcp.uten.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:13.296829+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "voko-guest",
+    "url": "https://www.vokovoko.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.308384+00:00",
+    "status": "rejected",
+    "reason": "The read operation timed out"
+  },
+  {
+    "id": "vox-teacher",
+    "url": "https://mcp.17zuoye.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.325056+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "weibo-cli",
+    "url": "https://cli.weibo.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.365484+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "wimo-gen",
+    "url": "https://wimogen.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.376819+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "wisdom",
+    "url": "https://api.wisdomuse.com/domestic/mcp",
+    "checkedAt": "2026-11-25T13:36:13.387603+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "wisenote",
+    "url": "https://100wiser.com/workbuddy/wisenote/meeting/mcp",
+    "checkedAt": "2026-11-25T13:36:13.394208+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "workrally1",
+    "url": "https://workrally.qq.com/zenstudio/api/mcp",
+    "checkedAt": "2026-11-25T13:36:13.398231+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "xiaoe-cloud-cli",
+    "url": "https://agent.xiaoe-tech.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.402221+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "xiaoliebian-geo",
+    "url": "https://w.xiaoliebian.com/api/xiaoliebian-geo/mcp/geo",
+    "checkedAt": "2026-11-25T13:36:13.413506+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "xkw",
+    "url": "https://openapi.xkw.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.457678+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "xmed-figure-mcp",
+    "url": "https://x-med-kyy-mcp.dazd.cn/kyy_visualization_mcp",
+    "checkedAt": "2026-11-25T13:36:13.459507+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "xq-fund-data",
+    "url": "https://m.xqfunds.com/qunjiet/service/mcp/workbuddy",
+    "checkedAt": "2026-11-25T13:36:13.473330+00:00",
+    "initialize": 200,
+    "protocolVersion": "2025-11-25",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 8
+  },
+  {
+    "id": "xuan-gu-mo-fang",
+    "url": "https://appmcp.abctougu.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:13.521695+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "yanxu",
+    "url": "https://toolsvip.cn/mcp",
+    "checkedAt": "2026-11-25T13:36:13.535412+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "ydw-buddymcp",
+    "url": "https://yudawang.top/buddymcp/mcp",
+    "checkedAt": "2026-11-25T13:36:13.541207+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "yichayun-trade-data",
+    "url": "https://mcp.trade-ai.com/mcp/",
+    "checkedAt": "2026-11-25T13:36:13.545464+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "yiqi-query",
+    "url": "https://api.yiqibazi.com/mcp",
+    "checkedAt": "2026-11-25T13:36:13.593359+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 7
+  },
+  {
+    "id": "yiya-dental",
+    "url": "https://dental-mcp.wdreampool.top/mcp-public",
+    "checkedAt": "2026-11-25T13:36:13.604817+00:00",
+    "initialize": 200,
+    "protocolVersion": "2024-11-05",
+    "status": "ready",
+    "toolsList": 200,
+    "paginated": false,
+    "toolCount": 9
+  },
+  {
+    "id": "yj-fin-data",
+    "url": "https://open.yunjilink.com/fin/mcp",
+    "checkedAt": "2026-11-25T13:36:13.612889+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "youcai-ai",
+    "url": "https://youcai.art/api/mcp",
+    "checkedAt": "2026-11-25T13:36:13.622203+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "youshu-bd-mate",
+    "url": "https://open.yscredit.com/ys-mcp/report",
+    "checkedAt": "2026-11-25T13:36:13.675984+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "zhangsanfeng",
+    "url": "https://mcp.zhangsanfeng.vip/",
+    "checkedAt": "2026-11-25T13:36:13.677807+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  },
+  {
+    "id": "zhini-ai-assistant",
+    "url": "https://mcp.h5bqb.top/mcp",
+    "checkedAt": "2026-11-25T13:36:13.684643+00:00",
+    "status": "rejected",
+    "reason": "HTTP 401",
+    "oauth": true
+  }
+]

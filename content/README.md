@@ -7,7 +7,7 @@
 ```
 content/
   skills/<id>/        技能目录原样（SKILL.md + 脚本 + 资源）+ interface.json（中文元数据）
-  experts/<id>.toml   agent-role TOML（evowork 05 §5.1 的格式），只收我们自己写的（CLAUDE.md H7）
+  experts/<id>/      原生角色 TOML，或经许可审核的单人专家清单与角色 Markdown（构建时转为 TOML）
   connectors/<id>/    connector.json（与 evowork connectors.json 的条目同构）；stdio 类另带 server 源码（H6）
 ```
 

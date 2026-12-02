@@ -19,7 +19,7 @@ export interface SourceSpec {
   readonly commit: string;
   readonly include?: readonly string[] | undefined;
   readonly exclude?: readonly string[] | undefined;
-  readonly kinds: readonly ('skill' | 'connector')[];
+  readonly kinds: readonly ('skill' | 'connector' | 'expert')[];
   readonly note?: string | undefined;
 }
 
@@ -39,7 +39,7 @@ export function readSources(path = join(HUB_ROOT, 'sources.yaml')): readonly Sou
       commit: r.commit,
       ...(Array.isArray(r.include) ? { include: r.include as string[] } : {}),
       ...(Array.isArray(r.exclude) ? { exclude: r.exclude as string[] } : {}),
-      kinds: Array.isArray(r.kinds) ? (r.kinds as ('skill' | 'connector')[]) : ['skill'],
+      kinds: Array.isArray(r.kinds) ? (r.kinds as SourceSpec['kinds']) : ['skill'],
       ...(typeof r.note === 'string' ? { note: r.note } : {}),
     };
   });
@@ -73,7 +73,7 @@ export interface DiscoveredSkill {
   /** 相对上游根的技能目录。 */
   readonly dir: string;
   readonly files: readonly SkillFile[];
-  /** 最近的插件根（有 `.codex-plugin/plugin.json` 或 `.claude-plugin/plugin.json`）。 */
+  /** 最近的插件根（含 WorkBuddy 的 `.codebuddy-plugin/plugin.json`）。 */
   readonly pluginDir?: string | undefined;
 }
 
@@ -145,7 +145,7 @@ function findPluginRoot(root: string, from: string): string | undefined {
   let dir = from;
   const top = resolve(root);
   while (dir.startsWith(top)) {
-    if (existsSync(join(dir, '.codex-plugin', 'plugin.json')) || existsSync(join(dir, '.claude-plugin', 'plugin.json'))) {
+    if (['.codex-plugin', '.claude-plugin', '.codebuddy-plugin'].some((name) => existsSync(join(dir, name, 'plugin.json')))) {
       return toPosix(relative(root, dir));
     }
     if (dir === top) break;

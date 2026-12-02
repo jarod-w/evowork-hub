@@ -3,6 +3,12 @@ name: codebase-design
 description: Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
 ---
 
+## 明确交付范围
+
+用户只要概念分析、接口草案或术语解释时，默认在聊天中给出答案和最小草案，不创建办公文档，不为纯文本读取文档排版技能。题设明确是设计样例时，直接把它作为假设分析；没有指定本机源码就不反复扫描目录寻找题设系统。需要核验实际实现时才读取用户指定的相关文件，并区分证据与假设。用户要求保存时优先普通 Markdown 或代码文件；只有明确要求 Word 等办公格式才加载对应技能。
+
+一次完成 module/interface/depth/seam 的核心分析、一个更深的 interface 草案、它隐藏的复杂性与待验证条件；不要把最小分析扩展成完整重构或一套新报告流程。
+
 # Codebase Design
 
 Design **deep modules**: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface. Use this language and these principles wherever code is being designed or restructured. The aim is leverage for callers, locality for maintainers, and testability for everyone.

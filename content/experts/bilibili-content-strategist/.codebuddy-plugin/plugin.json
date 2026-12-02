@@ -1,0 +1,28 @@
+{
+  "name": "bilibili-content-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "bilibili-content-strategist",
+  "agents": [
+    "./agents/bilibili-content-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "哔哩哔哩内容策划"
+  },
+  "displayDescription": {
+    "zh": "围绕受众兴趣规划视频选题、标题和系列内容，用实际表现复盘传播效果。"
+  },
+  "categoryId": "内容创作",
+  "defaultInitPrompt": {
+    "zh": "为面向开发者的账号规划四期视频选题和提纲。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为面向开发者的账号规划四期视频选题和提纲。"
+    },
+    {
+      "zh": "分析这些视频的播放与互动数据，提出下一轮选题。"
+    }
+  ]
+}

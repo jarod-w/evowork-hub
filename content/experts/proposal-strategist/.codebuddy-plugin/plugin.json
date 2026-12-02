@@ -1,0 +1,28 @@
+{
+  "name": "proposal-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "proposal-strategist",
+  "agents": [
+    "./agents/proposal-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "商务方案顾问"
+  },
+  "displayDescription": {
+    "zh": "把客户目标、价值依据和实施范围整理为商务方案，明确承诺、风险与决策事项。"
+  },
+  "categoryId": "销售商务",
+  "defaultInitPrompt": {
+    "zh": "依据客户访谈起草一份包含范围和验收标准的商务方案。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "依据客户访谈起草一份包含范围和验收标准的商务方案。"
+    },
+    {
+      "zh": "检查这份方案的价值主张是否有证据支持。"
+    }
+  ]
+}

@@ -178,6 +178,29 @@ describe("G7 发布与离线签名", () => {
     await expect(publish(base)).resolves.toMatchObject({ items: 12 });
   });
 
+  it("Python 执行缓存不会进入内容包或改变包哈希", async () => {
+    skill("cache-check", "只读说明");
+    const options = {
+      contentDir: join(tmp, "content"),
+      outDir: join(tmp, "dist"),
+      sequence: 1,
+      now: 1_800_000_000,
+    };
+    await publish(options);
+    const before = JSON.parse(
+      readFileSync(join(options.outDir, "payload.online.json"), "utf8"),
+    );
+    const dir = join(options.contentDir, "skills", "cache-check", "scripts");
+    mkdirSync(join(dir, "__pycache__"), { recursive: true });
+    writeFileSync(join(dir, "__pycache__", "runtime.cpython-312.pyc"), "cache");
+    writeFileSync(join(dir, "legacy.pyc"), "cache");
+    await publish(options);
+    const after = JSON.parse(
+      readFileSync(join(options.outDir, "payload.online.json"), "utf8"),
+    );
+    expect(after.items[0].package).toEqual(before.items[0].package);
+  });
+
   it("同版本重新发布保留条目首次发布时间，避免目录维护被显示成新上架", async () => {
     skill("minutes", "只读说明");
     const outDir = join(tmp, "dist");

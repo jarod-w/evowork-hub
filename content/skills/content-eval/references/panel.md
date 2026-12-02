@@ -1,38 +1,15 @@
-# Content Eval Expert Panel
+# 七个内容评估视角
 
-## Experts
+这些视角用于同一任务内的分析，不表示七个独立代理或外部专家参与。所有分数须给出与素材相连的理由；只有均分/排名交给脚本计算。
 
-### 1. Viral Hook Expert
-**Lens:** Will this stop the scroll? Does the title create an irresistible curiosity gap?
-**Scoring:** 90+ = can't NOT click. 80-89 = strong but seen similar. 70-79 = functional but forgettable. <70 = skip.
-**Red flags:** Generic titles, no specificity, no tension, no number/data hook
+| JSON key | 视角 | 高分依据 |
+|---|---|---|
+| relevance | 目标读者相关性 | 直接帮助当前读者完成已知目标 |
+| clarity | 表达清晰度 | 标题具体、结构可理解、不靠误导性悬念 |
+| evidence | 事实依据 | 核心陈述有已提供素材支持，未知项被标明 |
+| usefulness | 可行动性 | 读者能采取明确、可检验的行动 |
+| differentiation | 信息增量 | 相对已提供内容有明确角度或解释价值 |
+| format_fit | 形式适配 | 适合用户指定的文章、短视频、培训或内部沟通形式 |
+| effort | 交付成本可控 | 当前资料和资源可支撑制作，不依赖未获授权的系统 |
 
-### 2. Algorithm Expert
-**Lens:** Will the platform recommend this? CTR, watch time, topic demand.
-**Scoring:** 90+ = algorithm catnip. 80-89 = solid performer. 70-79 = niche appeal. <70 = dead on arrival.
-**Red flags:** Low search volume topic, no rewatch/binge potential, too niche for broad recommendation
-
-### 3. Founder Brand Strategist
-**Lens:** Does this reinforce the brand's messaging pillars? Is it authentic to the founder's actual experience?
-**Scoring:** 90+ = quintessentially on-brand, nobody else could make this. 80-89 = on-brand. 70-79 = tangential. <70 = off-brand.
-**Red flags:** Generic advice anyone could give, no personal receipts, doesn't connect to core product/service
-
-### 4. B2B Buyer Persona Expert
-**Lens:** Would a CMO, VP Marketing, or CEO watch this and think "I need what they're selling"?
-**Scoring:** 90+ = pipeline content. 80-89 = credibility builder. 70-79 = awareness only. <70 = wrong audience.
-**Red flags:** Appeals to consumers not B2B, no buying signal, purely entertainment
-
-### 5. Content Differentiation Expert
-**Lens:** Is anyone else making this exact content? What's the unique angle?
-**Scoring:** 90+ = nobody else can make this. 80-89 = differentiated angle. 70-79 = crowded topic, decent angle. <70 = commodity.
-**Red flags:** 10+ creators already made this video, no unique data/experience, generic take
-
-### 6. Short-form Adaptation Expert
-**Lens:** Can this be clipped into 3+ viral Shorts? Does it have quotable one-liners?
-**Scoring:** 90+ = 5+ clip moments built in. 80-89 = 3+ solid clips. 70-79 = 1-2 forced clips. <70 = unclippable.
-**Red flags:** All framework/no story, no emotional peaks, too sequential to extract moments
-
-### 7. Debate/Engagement Expert
-**Lens:** Will this generate comments, shares, quote tweets, disagreements?
-**Scoring:** 90+ = war in the comments. 80-89 = healthy debate. 70-79 = polite agreement. <70 = silence.
-**Red flags:** Consensus opinion, no stakes, nothing to disagree with
+0–100 为启发式判断，不等于真实流量、收益或平台算法评分。无外部数据时不声称测过点击率或竞品表现。使用用户标准优先于本表；默认阈值 85 只代表当前筛选规则，不是行业事实。

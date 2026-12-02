@@ -1,0 +1,338 @@
+{
+  "source": "workbuddy-curated",
+  "upstreamCommit": "e5ee2e42fa57a880168f5035e812dd9c78bcb62d",
+  "evowork": "8945349482a59e03a05bbb6aa16672e944ce59b5",
+  "rulesVersion": "2026-10-02.2",
+  "pythonModules": "办公运行时（/Users/jarod.ai/develop/evowork/evowork/build/office/mac-arm64/runtime/bin/python3）",
+  "skills": [
+    {
+      "dir": "experts/finance/skills/audit-support",
+      "plugin": "experts/finance",
+      "name": "audit-support",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/finance/skills/close-management",
+      "plugin": "experts/finance",
+      "name": "close-management",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/finance/skills/financial-statements",
+      "plugin": "experts/finance",
+      "name": "financial-statements",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/finance/skills/journal-entry-prep",
+      "plugin": "experts/finance",
+      "name": "journal-entry-prep",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/finance/skills/reconciliation",
+      "plugin": "experts/finance",
+      "name": "reconciliation",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/finance/skills/variance-analysis",
+      "plugin": "experts/finance",
+      "name": "variance-analysis",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/product-management/skills/competitive-analysis",
+      "plugin": "experts/product-management",
+      "name": "competitive-analysis",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/product-management/skills/feature-spec",
+      "plugin": "experts/product-management",
+      "name": "feature-spec",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/product-management/skills/metrics-tracking",
+      "plugin": "experts/product-management",
+      "name": "metrics-tracking",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/product-management/skills/roadmap-management",
+      "plugin": "experts/product-management",
+      "name": "roadmap-management",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/product-management/skills/stakeholder-comms",
+      "plugin": "experts/product-management",
+      "name": "stakeholder-comms",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    },
+    {
+      "dir": "experts/product-management/skills/user-research-synthesis",
+      "plugin": "experts/product-management",
+      "name": "user-research-synthesis",
+      "license": {
+        "spdx": "Apache-2.0",
+        "class": "permissive",
+        "from": "plugin-license-file"
+      },
+      "security": {
+        "level": "p0",
+        "codes": [],
+        "manual": false
+      },
+      "compat": {
+        "blockers": [],
+        "flags": [],
+        "missingPython": [],
+        "outsideSkill": [],
+        "missingNode": [],
+        "hosts": []
+      },
+      "decision": {
+        "verdict": "accept",
+        "reasons": []
+      }
+    }
+  ],
+  "connectors": {
+    "remote": 18,
+    "stdio": 7,
+    "apps": 0
+  }
+}

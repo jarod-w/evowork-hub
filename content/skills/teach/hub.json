@@ -1,11 +1,14 @@
 {
-  "version": "1.0.0-evowork.1",
+  "version": "1.0.0-evowork.3",
   "minAppVersion": "0.6.2",
   "promptVisible": false,
   "interface": {
     "displayName": "概念讲解",
     "description": "围绕当前项目里的一个概念讲解，并留下可以复习的术语和例子。",
-    "category": "效率"
+    "category": "效率",
+    "runtimeDependencies": [
+      "office"
+    ]
   },
   "license": {
     "spdx": "MIT",

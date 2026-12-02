@@ -1,11 +1,14 @@
 {
-  "version": "1.0.0-evowork.2",
+  "version": "1.0.0-evowork.3",
   "minAppVersion": "0.6.2",
   "promptVisible": true,
   "interface": {
     "displayName": "文献引用",
     "description": "按 GB/T 7714 等格式整理参考文献，并用公开接口核对 DOI 和 ISBN。",
-    "category": "研究"
+    "category": "研究",
+    "runtimeDependencies": [
+      "office"
+    ]
   },
   "license": {
     "spdx": "Apache-2.0",

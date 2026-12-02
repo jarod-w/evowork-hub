@@ -1,0 +1,28 @@
+{
+  "name": "software-architect",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "software-architect",
+  "agents": [
+    "./agents/software-architect.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "软件架构师"
+  },
+  "displayDescription": {
+    "zh": "梳理系统边界与架构决策，比较方案成本、演进路径和可验证的风险。"
+  },
+  "categoryId": "技术工程",
+  "defaultInitPrompt": {
+    "zh": "比较模块化单体与微服务在本项目中的取舍。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "比较模块化单体与微服务在本项目中的取舍。"
+    },
+    {
+      "zh": "为这次架构改动起草一份技术决策记录。"
+    }
+  ]
+}

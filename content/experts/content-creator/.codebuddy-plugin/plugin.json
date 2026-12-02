@@ -1,0 +1,28 @@
+{
+  "name": "content-creator",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "content-creator",
+  "agents": [
+    "./agents/content-creator.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "内容创作顾问"
+  },
+  "displayDescription": {
+    "zh": "围绕目标读者规划文章与活动内容，保持事实可核对、语气一致和交付可执行。"
+  },
+  "categoryId": "内容创作",
+  "defaultInitPrompt": {
+    "zh": "为新产品发布拟定一周的内容主题与文章提纲。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为新产品发布拟定一周的内容主题与文章提纲。"
+    },
+    {
+      "zh": "把这篇技术介绍改写成适合业务读者的文章。"
+    }
+  ]
+}

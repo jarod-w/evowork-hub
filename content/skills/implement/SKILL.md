@@ -1,16 +1,18 @@
 ---
 name: implement
-description: "Implement a piece of work based on a spec or set of tickets."
+description: 根据用户提供的规格或任务实现代码，并用实际测试和双轴审查验证结果。
 ---
 
-Implement the work described by the user in the spec or tickets.
+# 按规格实现
 
-If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
+先读取用户给出的规格、任务和相关代码，明确可验收行为。只有引用指向无法访问的外部工单且没有需求正文时，才需要补充信息；本机规格或消息中的完整要求即可作为实现依据。
 
-Call the Skill tool with "tdd" where possible, at pre-agreed seams.
+## 实现与验证
 
-Run typechecking regularly, single test files regularly, and the full test suite once at the end.
+- 在现有行为接口写或选择一个能复现缺口的测试；运行得到预期失败后做最小实现，再运行同一测试。已有测试覆盖需求时可直接复用。
+- 只检查相关项目的规范与实际执行入口。依项目采用的运行时运行类型检查、相关测试，完成后运行适合改动范围的回归。不要安装未获授权的工具。
+- 做两次独立审查：Standards 检查项目规范及明显代码问题；Spec 检查每条验收条件、边界及范围。修复发现的问题并复验。
+- tdd、code-review 若出现在当前已安装技能目录，可读取它们的 SKILL.md 补充指导；这两个步骤本身按上面的流程就能完成，不要求名为 Skill 的工具，也不把未安装的技能当作执行阻塞。
+- 只有用户明确要求子代理或并行时才委派，否则在当前任务完成两个审查维度。
 
-Once done, call the Skill tool with "code-review" to review the work.
-
-Commit your work to the current branch.
+交付实际改动、测试结果和仍未满足的条件。生成交付文件时，使用工具目录中真实的 workspace_files 登记/打开工具；不要在 shell 中执行 JavaScript 工具调用或定义空壳函数模拟工具。只有用户明确要求提交代码时才创建 Git commit；外部工单修改同样以用户授权和真实连接器为前提。

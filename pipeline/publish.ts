@@ -47,7 +47,8 @@ const OFFLINE_TTL_SEC = 180 * 24 * 3600;
  * 路径按安装后的位置估：随包技能在应用包里，Hub 技能在内核家目录里（路径本身约占三成成本）。
  */
 const MIN_CONTEXT_WINDOW = 128_000;
-const BUNDLED_SKILL_PATH = "/Applications/EvoWork.app/Contents/Resources/plugins/skills";
+const BUNDLED_SKILL_PATH =
+  "/Applications/EvoWork.app/Contents/Resources/plugins/skills";
 const HUB_SKILL_PATH = "/Users/evowork-user/.evowork/kernel/skills";
 
 export interface PublishInput {
@@ -290,7 +291,13 @@ function readFiles(dir: string): { path: string; bytes: Uint8Array }[] {
   const out: { path: string; bytes: Uint8Array }[] = [];
   const walk = (here: string) => {
     for (const name of readdirSync(here)) {
-      if (name === ".DS_Store" || name === "node_modules" || name === ".git")
+      if (
+        name === ".DS_Store" ||
+        name === "node_modules" ||
+        name === ".git" ||
+        name === "__pycache__" ||
+        /\.py[co]$/.test(name)
+      )
         continue;
       const full = join(here, name);
       if (statSync(full).isDirectory()) walk(full);

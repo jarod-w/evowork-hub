@@ -11,7 +11,7 @@
  * 报告里只有路径、许可、结论这些元数据，**不复制上游正文**（没写许可的内容不许出现在本仓库里，H1）。
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 
@@ -94,7 +94,8 @@ export async function analyze(input: {
     if (skill.pluginDir !== undefined) {
       const manifest =
         readJson(join(input.root, skill.pluginDir, '.codex-plugin', 'plugin.json')) ??
-        readJson(join(input.root, skill.pluginDir, '.claude-plugin', 'plugin.json'));
+        readJson(join(input.root, skill.pluginDir, '.claude-plugin', 'plugin.json')) ??
+        readJson(join(input.root, skill.pluginDir, '.codebuddy-plugin', 'plugin.json'));
       manifestLicense = typeof manifest?.license === 'string' ? manifest.license : undefined;
       pluginLicense = readFirst(join(input.root, skill.pluginDir), ['LICENSE', 'LICENSE.md', 'LICENSE.txt']);
     }
@@ -223,7 +224,7 @@ function pluginModuleNames(pluginRoot: string, skillRel: string): ReadonlySet<st
 function readFirst(dir: string, names: readonly string[]): string | undefined {
   for (const n of names) {
     const p = join(dir, n);
-    if (existsSync(p)) return readFileSync(p, 'utf8');
+    if (existsSync(p) && statSync(p).isFile()) return readFileSync(p, 'utf8');
   }
   return undefined;
 }

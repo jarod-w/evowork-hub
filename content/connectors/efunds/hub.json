@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "minAppVersion": "0.6.2",
+  "promptVisible": false,
+  "transport": "http",
+  "interface": {
+    "displayName": "易方达基金数据",
+    "description": "查询易方达基金画像、已披露持仓、产业链和公开资讯；数据范围以服务端为准。",
+    "category": "数据"
+  },
+  "license": {
+    "spdx": "MIT",
+    "upstream": "https://sc.efunds.com.cn/api/csai-mcp-service/mcp/",
+    "modified": false
+  }
+}

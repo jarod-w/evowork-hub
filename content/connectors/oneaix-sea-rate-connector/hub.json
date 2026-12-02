@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "minAppVersion": "0.6.2",
+  "promptVisible": false,
+  "transport": "http",
+  "interface": {
+    "displayName": "海运运价查询",
+    "description": "把港口名称转换为港口代码并查询港口间海运报价；报价有效期以返回结果为准。",
+    "category": "业务"
+  },
+  "license": {
+    "spdx": "MIT",
+    "upstream": "https://agentic-api.excapp.com/public-api/v1/mcps/sea_rate/mcp",
+    "modified": false
+  }
+}

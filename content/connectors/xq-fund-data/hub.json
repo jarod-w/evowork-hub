@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "minAppVersion": "0.6.2",
+  "promptVisible": false,
+  "transport": "http",
+  "interface": {
+    "displayName": "兴全基金公开数据",
+    "description": "查询公司公开基金、已披露持仓、业绩与市场观点，保留数据日期和单位。",
+    "category": "数据"
+  },
+  "license": {
+    "spdx": "MIT",
+    "upstream": "https://m.xqfunds.com/qunjiet/service/mcp/workbuddy",
+    "modified": false
+  }
+}

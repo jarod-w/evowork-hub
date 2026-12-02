@@ -1,11 +1,14 @@
 {
-  "version": "1.0.0-evowork.1",
+  "version": "1.0.0-evowork.2",
   "minAppVersion": "0.6.2",
   "promptVisible": false,
   "interface": {
     "displayName": "原型验证",
     "description": "写一份用完即弃的原型，核对状态逻辑或界面是否成立。",
-    "category": "工程"
+    "category": "工程",
+    "runtimeDependencies": [
+      "office"
+    ]
   },
   "license": {
     "spdx": "MIT",

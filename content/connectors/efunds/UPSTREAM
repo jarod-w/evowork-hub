@@ -1,0 +1,4 @@
+https://github.com/infometa/workbuddyskills
+commit e5ee2e42fa57a880168f5035e812dd9c78bcb62d
+path connectors/efunds/mcp.json
+endpoint https://sc.efunds.com.cn/api/csai-mcp-service/mcp/

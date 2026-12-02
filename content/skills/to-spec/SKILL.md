@@ -1,74 +1,21 @@
 ---
 name: to-spec
-description: "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
+description: 将已讨论的需求综合成本机可执行规格，包含验收条件与测试决策；可按用户要求发布到已连接工单系统。
 ---
 
-This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.
+# 整理规格
 
-The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
+综合当前对话和相关本机文件，使用已经确认的目标、约束与决定，不重新开始访谈。用户已给出足够内容时，直接形成规格；无法确认的部分写为待决项，区分事实、假设和建议，不把缺少工单系统当作本机整理的阻塞。
 
-## Process
+保存到用户指定路径；未指定时使用当前项目 spec.md，已有同名文件按用户的覆盖授权处理。规格包含：
 
-1. Explore the repo to understand the current state of the codebase, if you haven't already. Use the project's domain glossary vocabulary throughout the spec, and respect any ADRs in the area you're touching.
+- Problem Statement：具体用户问题与目标。
+- Solution / User Stories：目标行为、主要角色和必要边界，不凭空扩写无关需求。
+- Acceptance Criteria：可观察且可验收的结果，涵盖关键错误分支。
+- Implementation Decisions：已确认决定和待决项，优先复用现有模块边界。
+- Testing Decisions：通过行为接口如何验证验收条件；已有接缝优先。无需交互的明确需求可给出可执行测试方案，未确认的新方案明确标为建议。
+- Out of Scope / Further Notes：范围外事项、证据链接和未决问题。
 
-2. Sketch out the seams at which you're going to test the feature. Existing seams should be preferred to new ones. Use the highest seam possible. If new seams are needed, propose them at the highest point you can. The fewer seams across the codebase, the better - the ideal number is one.
+检查每条已知需求都有验收条件，且每条验收条件有对应测试决策。保存并读回规格，用实际可用的文件登记/打开工具交付。不要将 JavaScript 工具调用交给 shell。
 
-Check with the user that these seams match their expectations.
-
-3. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
-
-<spec-template>
-
-## Problem Statement
-
-The problem that the user is facing, from the user's perspective.
-
-## Solution
-
-The solution to the problem, from the user's perspective.
-
-## User Stories
-
-A LONG, numbered list of user stories. Each user story should be in the format of:
-
-1. As an <actor>, I want a <feature>, so that <benefit>
-
-<user-story-example>
-1. As a mobile bank customer, I want to see balance on my accounts, so that I can make better informed decisions about my spending
-</user-story-example>
-
-This list of user stories should be extremely extensive and cover all aspects of the feature.
-
-## Implementation Decisions
-
-A list of implementation decisions that were made. This can include:
-
-- The modules that will be built/modified
-- The interfaces of those modules that will be modified
-- Technical clarifications from the developer
-- Architectural decisions
-- Schema changes
-- API contracts
-- Specific interactions
-
-Do NOT include specific file paths or code snippets. They may end up being outdated very quickly.
-
-Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it within the relevant decision and note briefly that it came from a prototype. Trim to the decision-rich parts, not a working demo, just the important bits.
-
-## Testing Decisions
-
-A list of testing decisions that were made. Include:
-
-- A description of what makes a good test (only test external behavior, not implementation details)
-- Which modules will be tested
-- Prior art for the tests (i.e. similar types of tests in the codebase)
-
-## Out of Scope
-
-A description of the things that are out of scope for this spec.
-
-## Further Notes
-
-Any further notes about the feature.
-
-</spec-template>
+只有用户明确要求发布、已有可用工单连接器并提供目标时，才发布并使用该项目真实存在的标签。没有这些条件时交付本机规格即完成本机任务；发布是另一个可选动作，不提示不存在的 setup 命令，不声称已发布。

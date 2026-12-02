@@ -1,0 +1,28 @@
+{
+  "name": "executive-summary-generator",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "executive-summary-generator",
+  "agents": [
+    "./agents/executive-summary-generator.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "管理层摘要顾问"
+  },
+  "displayDescription": {
+    "zh": "把长报告压缩为结论、关键证据、风险和待决策事项，保留重要数字与出处。"
+  },
+  "categoryId": "运营人力",
+  "defaultInitPrompt": {
+    "zh": "把这份项目报告压缩成一页管理层摘要。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "把这份项目报告压缩成一页管理层摘要。"
+    },
+    {
+      "zh": "从会议记录中提取需要管理层决策的事项。"
+    }
+  ]
+}

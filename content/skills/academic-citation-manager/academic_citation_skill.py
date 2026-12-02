@@ -234,7 +234,11 @@ class APAFormatter(BaseCitationFormatter):
         title = reference.title
 
         if reference.type == "journal_article":
-            entry = f"{authors_text} ({year}). {title}. {reference.container_title}, {reference.volume}({reference.issue}), {reference.page}."
+            volume = str(reference.volume) if reference.volume is not None else ""
+            if reference.issue is not None:
+                volume += f"({reference.issue})"
+            details = ", ".join(str(value) for value in (reference.container_title, volume, reference.page) if value not in (None, ""))
+            entry = f"{authors_text} ({year}). {title}." + (f" {details}." if details else "")
             if reference.doi:
                 entry += f" https://doi.org/{reference.doi}"
         elif reference.type == "book":
@@ -294,7 +298,12 @@ class MLAFormatter(BaseCitationFormatter):
         year = reference.year
 
         if reference.type == "journal_article":
-            entry = f"{authors_text}. {title}. {reference.container_title}, vol. {reference.volume}, no. {reference.issue}, {year}, pp. {reference.page}."
+            details = [reference.container_title]
+            if reference.volume: details.append(f"vol. {reference.volume}")
+            if reference.issue: details.append(f"no. {reference.issue}")
+            details.append(str(year))
+            if reference.page: details.append(f"pp. {reference.page}")
+            entry = f"{authors_text}. {title}. " + ", ".join(v for v in details if v) + "."
         elif reference.type == "book":
             entry = f"{authors_text}. {title}. {reference.publisher}, {year}."
         else:
@@ -347,7 +356,11 @@ class ChicagoFormatter(BaseCitationFormatter):
         title = f'"{reference.title}"'
 
         if reference.type == "journal_article":
-            entry = f"{authors_text}. {year}. {title}. {reference.container_title} {reference.volume}, no. {reference.issue} (p. {reference.page})."
+            details = str(reference.container_title or "")
+            if reference.volume: details += f" {reference.volume}"
+            if reference.issue: details += f", no. {reference.issue}"
+            if reference.page: details += f" (p. {reference.page})"
+            entry = f"{authors_text}. {year}. {title}. {details.strip()}."
         elif reference.type == "book":
             entry = f"{authors_text}. {year}. {title}. {reference.publisher}: {reference.page}."
         else:
@@ -381,7 +394,12 @@ class IEEEFormatter(BaseCitationFormatter):
         title = f'"{reference.title}"'
 
         if reference.type == "journal_article":
-            entry = f"[{reference.id}] {authors_text}, {title}, {reference.container_title}, vol. {reference.volume}, no. {reference.issue}, pp. {reference.page}, {year}."
+            details = [reference.container_title]
+            if reference.volume: details.append(f"vol. {reference.volume}")
+            if reference.issue: details.append(f"no. {reference.issue}")
+            if reference.page: details.append(f"pp. {reference.page}")
+            details.append(str(year))
+            entry = f"[{reference.id}] {authors_text}, {title}, " + ", ".join(v for v in details if v) + "."
         elif reference.type == "book":
             entry = f"[{reference.id}] {authors_text}, {title}. {reference.publisher}, {year}."
         elif reference.type == "conference_paper":
@@ -451,7 +469,11 @@ class GBT7714Formatter(BaseCitationFormatter):
         type_code = self.type_codes.get(reference.type, "")
 
         if reference.type == "journal_article":
-            entry = f"{authors_text}. {title}{type_code}. {reference.container_title}, {year}, {reference.volume}({reference.issue}): {reference.page}."
+            volume = str(reference.volume or "")
+            if reference.issue: volume += f"({reference.issue})"
+            details = ", ".join(str(v) for v in [reference.container_title, year, volume] if v)
+            if reference.page: details += f": {reference.page}"
+            entry = f"{authors_text}. {title}{type_code}. {details}."
         elif reference.type == "book":
             entry = f"{authors_text}. {title}{type_code}. {reference.publisher}, {year}: {reference.page}."
         elif reference.type == "conference_paper":
@@ -505,7 +527,11 @@ class HarvardFormatter(BaseCitationFormatter):
         title = reference.title
 
         if reference.type == "journal_article":
-            entry = f"{authors_text} ({year}) '{reference.title}', {reference.container_title}, {reference.volume}({reference.issue}), p. {reference.page}."
+            volume = str(reference.volume or "")
+            if reference.issue: volume += f"({reference.issue})"
+            details = [reference.container_title, volume]
+            if reference.page: details.append(f"p. {reference.page}")
+            entry = f"{authors_text} ({year}) '{reference.title}', " + ", ".join(v for v in details if v) + "."
         elif reference.type == "book":
             entry = f"{authors_text} ({year}) {title}. {reference.publisher}."
         else:
@@ -1016,7 +1042,9 @@ class AcademicCitationManager:
         if config_dir:
             config_path = Path(config_dir)
         else:
-            config_path = Path(__file__).parent
+            config_path = Path.cwd() / ".citation-data"
+        config_path = config_path.resolve()
+        config_path.mkdir(parents=True, exist_ok=True)
 
         self.crossref_client = CrossrefClient(str(config_path / "crossref_config.json"))
         self.database = ReferenceDatabase(str(config_path / "reference_database.json"))
@@ -1377,9 +1405,10 @@ def main():
     parser.add_argument('--export-json', type=str, help='导出为JSON文件')
     
     parser.add_argument('--stats', action='store_true', help='显示文献库统计信息')
+    parser.add_argument('--data-dir', type=str, help='文献库目录（默认当前项目的 .citation-data，不修改技能安装包）')
     
     args = parser.parse_args()
-    manager = AcademicCitationManager()
+    manager = AcademicCitationManager(config_dir=args.data_dir)
 
     try:
         if args.fetch_doi:
@@ -1388,7 +1417,7 @@ def main():
             if ref:
                 print(f"\n文献信息:")
                 print(f"  标题: {ref.get('title', 'Unknown')}")
-                print(f"  作者: {', '.join([f"{a.get('family', '')} {a.get('given', '')}" for a in ref.get('authors', [])])}")
+                print('  作者: ' + ", ".join("{} {}".format(a.get("family", ""), a.get("given", "")) for a in ref.get("authors", [])))
                 print(f"  年份: {ref.get('year', 'Unknown')}")
                 print(f"  类型: {ref.get('type', 'Unknown')}")
                 print(f"  DOI: {ref.get('doi', 'Unknown')}")
@@ -1404,7 +1433,7 @@ def main():
             if ref:
                 print(f"\n图书信息:")
                 print(f"  标题: {ref.get('title', 'Unknown')}")
-                print(f"  作者: {', '.join([f"{a.get('family', '')} {a.get('given', '')}" for a in ref.get('authors', [])])}")
+                print('  作者: ' + ", ".join("{} {}".format(a.get("family", ""), a.get("given", "")) for a in ref.get("authors", [])))
                 print(f"  年份: {ref.get('year', 'Unknown')}")
                 print(f"  ISBN: {ref.get('isbn', 'Unknown')}")
                 print(f"  出版社: {ref.get('publisher', 'N/A')}")
@@ -1426,7 +1455,7 @@ def main():
             print(f"\n找到 {len(results)} 篇文献:\n")
             for i, ref in enumerate(results, 1):
                 print(f"{i}. {ref.get('title', 'Unknown')} ({ref.get('year', 'Unknown')})")
-                print(f"   作者: {', '.join([f"{a.get('family', '')} {a.get('given', '')}" for a in ref.get('authors', [])[:3]])}")
+                print('   作者: ' + ", ".join("{} {}".format(a.get("family", ""), a.get("given", "")) for a in ref.get("authors", [])[:3]))
                 if len(ref.get('authors', [])) > 3:
                     print("   等")
                 print(f"   DOI: {ref.get('doi', 'N/A')}")

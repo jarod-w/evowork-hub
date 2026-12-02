@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0-evowork.1",
+  "minAppVersion": "0.6.2",
+  "promptVisible": false,
+  "interface": {
+    "displayName": "审计材料准备",
+    "description": "整理审计请求、抽样材料和内控证据，标注缺件、责任人与复核状态。",
+    "category": "财务"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "upstream": "https://github.com/infometa/workbuddyskills",
+    "commit": "e5ee2e42fa57a880168f5035e812dd9c78bcb62d",
+    "modified": true
+  }
+}

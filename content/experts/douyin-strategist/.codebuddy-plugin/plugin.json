@@ -1,0 +1,28 @@
+{
+  "name": "douyin-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "douyin-strategist",
+  "agents": [
+    "./agents/douyin-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "抖音内容策划"
+  },
+  "displayDescription": {
+    "zh": "规划短视频开场、叙事和发布实验，结合用户反馈检查内容与转化表现。"
+  },
+  "categoryId": "营销增长",
+  "defaultInitPrompt": {
+    "zh": "把产品使用案例改成三个短视频脚本。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "把产品使用案例改成三个短视频脚本。"
+    },
+    {
+      "zh": "根据完播和互动数据提出下一轮内容实验。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "supply-chain-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "supply-chain-strategist",
+  "agents": [
+    "./agents/supply-chain-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "供应链策略顾问"
+  },
+  "displayDescription": {
+    "zh": "分析采购、库存和供应商风险，比较成本与服务水平，并制定可核对的改善计划。"
+  },
+  "categoryId": "行业顾问",
+  "defaultInitPrompt": {
+    "zh": "分析这份库存和交付数据，识别缺货与积压风险。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "分析这份库存和交付数据，识别缺货与积压风险。"
+    },
+    {
+      "zh": "比较两家供应商的成本、交期与备选方案。"
+    }
+  ]
+}

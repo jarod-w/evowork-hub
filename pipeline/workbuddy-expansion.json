@@ -1,0 +1,306 @@
+{
+  "archive": {
+    "repo": "https://github.com/infometa/workbuddyskills",
+    "commit": "e5ee2e42fa57a880168f5035e812dd9c78bcb62d"
+  },
+  "agency": {
+    "repo": "https://github.com/msitarzewski/agency-agents",
+    "commit": "8ae6164602c95ca78828b148b9052460ee426885"
+  },
+  "items": [
+    {
+      "kind": "skill",
+      "id": "feature-spec",
+      "path": "experts/product-management/skills/feature-spec/SKILL.md",
+      "licensePath": "experts/product-management/LICENSE",
+      "sampleTask": "把团队协作文档的需求整理成一份产品需求文档。"
+    },
+    {
+      "kind": "skill",
+      "id": "roadmap-management",
+      "path": "experts/product-management/skills/roadmap-management/SKILL.md",
+      "licensePath": "experts/product-management/LICENSE",
+      "sampleTask": "把这份需求清单排成下一季度的产品路线图。"
+    },
+    {
+      "kind": "skill",
+      "id": "stakeholder-comms",
+      "path": "experts/product-management/skills/stakeholder-comms/SKILL.md",
+      "licensePath": "experts/product-management/LICENSE",
+      "sampleTask": "把项目周报改写成供管理层阅读的简短进展更新。"
+    },
+    {
+      "kind": "skill",
+      "id": "user-research-synthesis",
+      "path": "experts/product-management/skills/user-research-synthesis/SKILL.md",
+      "licensePath": "experts/product-management/LICENSE",
+      "sampleTask": "从这五份访谈记录中提炼共同痛点，并注明对应证据。"
+    },
+    {
+      "kind": "skill",
+      "id": "competitive-analysis",
+      "path": "experts/product-management/skills/competitive-analysis/SKILL.md",
+      "licensePath": "experts/product-management/LICENSE",
+      "sampleTask": "根据提供的资料，比较三个协作产品的能力和适用用户。"
+    },
+    {
+      "kind": "skill",
+      "id": "metrics-tracking",
+      "path": "experts/product-management/skills/metrics-tracking/SKILL.md",
+      "licensePath": "experts/product-management/LICENSE",
+      "sampleTask": "为新用户激活流程定义一组有明确口径的产品指标。"
+    },
+    {
+      "kind": "skill",
+      "id": "journal-entry-prep",
+      "path": "experts/finance/skills/journal-entry-prep/SKILL.md",
+      "licensePath": "experts/finance/LICENSE",
+      "sampleTask": "根据这些预付费用明细起草本月摊销分录并检查借贷平衡。"
+    },
+    {
+      "kind": "skill",
+      "id": "reconciliation",
+      "path": "experts/finance/skills/reconciliation/SKILL.md",
+      "licensePath": "experts/finance/LICENSE",
+      "sampleTask": "对照这份银行流水与现金总账，列出未达账项及对账差额。"
+    },
+    {
+      "kind": "skill",
+      "id": "financial-statements",
+      "path": "experts/finance/skills/financial-statements/SKILL.md",
+      "licensePath": "experts/finance/LICENSE",
+      "sampleTask": "根据这份试算平衡表整理损益表，列出缺失或无法归类的科目。"
+    },
+    {
+      "kind": "skill",
+      "id": "variance-analysis",
+      "path": "experts/finance/skills/variance-analysis/SKILL.md",
+      "licensePath": "experts/finance/LICENSE",
+      "sampleTask": "把本月收入与预算差异拆成可核对的因素，列出待验证的原因。"
+    },
+    {
+      "kind": "skill",
+      "id": "close-management",
+      "path": "experts/finance/skills/close-management/SKILL.md",
+      "licensePath": "experts/finance/LICENSE",
+      "sampleTask": "为一家服务企业制定月末结账清单，列出任务依赖和复核人。"
+    },
+    {
+      "kind": "skill",
+      "id": "audit-support",
+      "path": "experts/finance/skills/audit-support/SKILL.md",
+      "licensePath": "experts/finance/LICENSE",
+      "sampleTask": "把这份审计请求清单整理为材料跟踪表，标明缺件与责任人。"
+    },
+    {
+      "kind": "expert",
+      "id": "brand-guardian",
+      "path": "design/design-brand-guardian.md",
+      "discoveredPath": "experts/brand-guardian",
+      "sampleTask": "检查这份品牌规范在网页和演示稿中的使用是否一致。"
+    },
+    {
+      "kind": "expert",
+      "id": "ui-designer",
+      "path": "design/design-ui-designer.md",
+      "discoveredPath": "experts/ui-designer",
+      "sampleTask": "为订单管理页设计布局、筛选区和空状态。"
+    },
+    {
+      "kind": "expert",
+      "id": "backend-architect",
+      "path": "engineering/engineering-backend-architect.md",
+      "discoveredPath": "experts/backend-architect",
+      "sampleTask": "为订单与库存服务设计接口和数据一致性方案。"
+    },
+    {
+      "kind": "expert",
+      "id": "frontend-developer",
+      "path": "engineering/engineering-frontend-developer.md",
+      "discoveredPath": "experts/frontend-developer",
+      "sampleTask": "根据现有项目实现一个支持筛选与分页的列表页。"
+    },
+    {
+      "kind": "expert",
+      "id": "software-architect",
+      "path": "engineering/engineering-software-architect.md",
+      "discoveredPath": "experts/software-architect",
+      "sampleTask": "比较模块化单体与微服务在本项目中的取舍。"
+    },
+    {
+      "kind": "expert",
+      "id": "ai-engineer",
+      "path": "engineering/engineering-ai-engineer.md",
+      "discoveredPath": "experts/ai-engineer",
+      "sampleTask": "为企业知识问答设计检索与回答评测方案。"
+    },
+    {
+      "kind": "expert",
+      "id": "trend-researcher",
+      "path": "product/product-trend-researcher.md",
+      "discoveredPath": "experts/trend-researcher",
+      "sampleTask": "研究协作工具的使用趋势，注明来源和时间。"
+    },
+    {
+      "kind": "expert",
+      "id": "content-creator",
+      "path": "marketing/marketing-content-creator.md",
+      "discoveredPath": "experts/content-creator",
+      "sampleTask": "为新产品发布拟定一周的内容主题与文章提纲。"
+    },
+    {
+      "kind": "expert",
+      "id": "social-media-strategist",
+      "path": "marketing/marketing-social-media-strategist.md",
+      "discoveredPath": "experts/social-media-strategist",
+      "sampleTask": "为一家企业服务公司制定月度社交媒体内容计划。"
+    },
+    {
+      "kind": "expert",
+      "id": "growth-hacker",
+      "path": "marketing/marketing-growth-hacker.md",
+      "discoveredPath": "experts/growth-hacker",
+      "sampleTask": "为注册到首次使用的转化漏斗设计三个增长实验。"
+    },
+    {
+      "kind": "expert",
+      "id": "bilibili-content-strategist",
+      "path": "marketing/marketing-bilibili-content-strategist.md",
+      "discoveredPath": "experts/bilibili-content-strategist",
+      "sampleTask": "为面向开发者的账号规划四期视频选题和提纲。"
+    },
+    {
+      "kind": "expert",
+      "id": "douyin-strategist",
+      "path": "marketing/marketing-douyin-strategist.md",
+      "discoveredPath": "experts/douyin-strategist",
+      "sampleTask": "把产品使用案例改成三个短视频脚本。"
+    },
+    {
+      "kind": "expert",
+      "id": "zhihu-strategist",
+      "path": "marketing/marketing-zhihu-strategist.md",
+      "discoveredPath": "experts/zhihu-strategist",
+      "sampleTask": "为企业知识管理产品规划一组值得回答的专业问题。"
+    },
+    {
+      "kind": "expert",
+      "id": "discovery-coach",
+      "path": "sales/sales-discovery-coach.md",
+      "discoveredPath": "experts/discovery-coach",
+      "sampleTask": "为首次客户访谈设计问题，覆盖痛点与采购流程。"
+    },
+    {
+      "kind": "expert",
+      "id": "proposal-strategist",
+      "path": "sales/sales-proposal-strategist.md",
+      "discoveredPath": "experts/proposal-strategist",
+      "sampleTask": "依据客户访谈起草一份包含范围和验收标准的商务方案。"
+    },
+    {
+      "kind": "expert",
+      "id": "outbound-strategist",
+      "path": "sales/sales-outbound-strategist.md",
+      "discoveredPath": "experts/outbound-strategist",
+      "sampleTask": "为新的企业服务产品设计目标客户画像和拓展计划。"
+    },
+    {
+      "kind": "expert",
+      "id": "supply-chain-strategist",
+      "path": "specialized/supply-chain-strategist.md",
+      "discoveredPath": "experts/supply-chain-strategist",
+      "sampleTask": "分析这份库存和交付数据，识别缺货与积压风险。"
+    },
+    {
+      "kind": "expert",
+      "id": "executive-summary-generator",
+      "path": "support/support-executive-summary-generator.md",
+      "discoveredPath": "experts/executive-summary-generator",
+      "sampleTask": "把这份项目报告压缩成一页管理层摘要。"
+    },
+    {
+      "kind": "expert",
+      "id": "compliance-auditor",
+      "path": "security/security-compliance-auditor.md",
+      "discoveredPath": "experts/compliance-auditor",
+      "sampleTask": "根据提供的控制要求整理证据清单与负责人。"
+    },
+    {
+      "kind": "expert",
+      "id": "short-video-editing-coach",
+      "path": "marketing/marketing-short-video-editing-coach.md",
+      "discoveredPath": "experts/short-video-editing-coach",
+      "sampleTask": "为这份口播脚本规划镜头节奏和字幕重点。"
+    },
+    {
+      "kind": "connector",
+      "id": "efunds",
+      "path": "connectors/efunds/mcp.json",
+      "url": "https://sc.efunds.com.cn/api/csai-mcp-service/mcp/",
+      "protocolVersion": "2024-11-05",
+      "toolCount": 18,
+      "tools": [
+        "fund_profile_query",
+        "fund_metric_screen",
+        "search_wx_articles",
+        "get_wx_article_detail",
+        "industry_chain_query_node",
+        "industry_chain_get_node_index",
+        "industry_chain_get_node_definition",
+        "industry_chain_query_node_article",
+        "industry_chain_get_news_content",
+        "industry_chain_get_node_etf",
+        "industry_chain_query_etf_trade",
+        "industry_chain_get_node_stock",
+        "industry_chain_get_stock_detail",
+        "industry_chain_query_stock_fund",
+        "industry_chain_query_stock_trade",
+        "industry_chain_query_temperature_by_index",
+        "industry_chain_get_index_info",
+        "search_market_news"
+      ]
+    },
+    {
+      "kind": "connector",
+      "id": "youzan-content-search",
+      "path": "connectors/youzan-content-search/mcp.json",
+      "url": "https://www.youzan.com/_next/api/mcp",
+      "protocolVersion": "2024-11-05",
+      "toolCount": 2,
+      "tools": [
+        "search_youzan_content",
+        "get_youzan_page_content"
+      ]
+    },
+    {
+      "kind": "connector",
+      "id": "oneaix-sea-rate-connector",
+      "path": "connectors/oneaix-sea-rate-connector/mcp.json",
+      "url": "https://agentic-api.excapp.com/public-api/v1/mcps/sea_rate/mcp",
+      "protocolVersion": "2024-11-05",
+      "toolCount": 2,
+      "tools": [
+        "cvt_port_to_code",
+        "fetch_sea_rate"
+      ]
+    },
+    {
+      "kind": "connector",
+      "id": "xq-fund-data",
+      "path": "connectors/xq-fund-data/mcp.json",
+      "url": "https://m.xqfunds.com/qunjiet/service/mcp/workbuddy",
+      "protocolVersion": "2025-11-25",
+      "toolCount": 8,
+      "tools": [
+        "search_funds",
+        "get_fund_diagnosis",
+        "get_fund_performance",
+        "get_fund_holdings",
+        "get_market_commentary",
+        "get_fund_report_views",
+        "get_fund_manager_views",
+        "get_fund_article"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "growth-hacker",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "growth-hacker",
+  "agents": [
+    "./agents/growth-hacker.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "增长实验顾问"
+  },
+  "displayDescription": {
+    "zh": "识别漏斗瓶颈，设计可衡量的增长实验，明确假设、样本与停止条件。"
+  },
+  "categoryId": "营销增长",
+  "defaultInitPrompt": {
+    "zh": "为注册到首次使用的转化漏斗设计三个增长实验。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为注册到首次使用的转化漏斗设计三个增长实验。"
+    },
+    {
+      "zh": "复盘这次获客活动，区分有效信号与样本噪声。"
+    }
+  ]
+}

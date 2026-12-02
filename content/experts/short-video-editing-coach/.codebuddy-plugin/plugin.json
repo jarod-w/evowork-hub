@@ -1,0 +1,28 @@
+{
+  "name": "short-video-editing-coach",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "short-video-editing-coach",
+  "agents": [
+    "./agents/short-video-editing-coach.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "短视频剪辑教练"
+  },
+  "displayDescription": {
+    "zh": "根据素材与传播目标提出剪辑节奏、字幕和声音方案，给出可执行的镜头修改建议。"
+  },
+  "categoryId": "内容创作",
+  "defaultInitPrompt": {
+    "zh": "为这份口播脚本规划镜头节奏和字幕重点。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为这份口播脚本规划镜头节奏和字幕重点。"
+    },
+    {
+      "zh": "检查这份剪辑方案的开场、转场与结尾是否连贯。"
+    }
+  ]
+}

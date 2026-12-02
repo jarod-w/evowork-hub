@@ -1,0 +1,28 @@
+{
+  "name": "frontend-developer",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "frontend-developer",
+  "agents": [
+    "./agents/frontend-developer.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "前端开发工程师"
+  },
+  "displayDescription": {
+    "zh": "实现可维护的前端页面与交互，兼顾性能、响应式布局、可访问性和验证。"
+  },
+  "categoryId": "技术工程",
+  "defaultInitPrompt": {
+    "zh": "根据现有项目实现一个支持筛选与分页的列表页。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "根据现有项目实现一个支持筛选与分页的列表页。"
+    },
+    {
+      "zh": "检查这个页面的加载性能和键盘操作体验。"
+    }
+  ]
+}

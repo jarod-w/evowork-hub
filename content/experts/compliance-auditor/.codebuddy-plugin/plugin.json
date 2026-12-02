@@ -1,0 +1,28 @@
+{
+  "name": "compliance-auditor",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "compliance-auditor",
+  "agents": [
+    "./agents/compliance-auditor.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "合规审查顾问"
+  },
+  "displayDescription": {
+    "zh": "把适用要求映射到控制与证据，识别缺口和待复核项，形成可追溯的整改清单。"
+  },
+  "categoryId": "法务安全",
+  "defaultInitPrompt": {
+    "zh": "根据提供的控制要求整理证据清单与负责人。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "根据提供的控制要求整理证据清单与负责人。"
+    },
+    {
+      "zh": "检查这份内部控制说明中尚未覆盖的风险。"
+    }
+  ]
+}

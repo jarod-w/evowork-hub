@@ -1,0 +1,28 @@
+{
+  "name": "zhihu-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "zhihu-strategist",
+  "agents": [
+    "./agents/zhihu-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "知乎内容策划"
+  },
+  "displayDescription": {
+    "zh": "根据问题意图与专业证据组织回答和长文，兼顾可信度、读者价值与内容规划。"
+  },
+  "categoryId": "内容创作",
+  "defaultInitPrompt": {
+    "zh": "为企业知识管理产品规划一组值得回答的专业问题。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为企业知识管理产品规划一组值得回答的专业问题。"
+    },
+    {
+      "zh": "把这份案例改写成有证据和适用边界的知乎回答。"
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "origin": "https://hub.nucleant.cn",
+  "checkedAt": "2026-11-25T13:52:28.993Z",
+  "sequence": 9,
+  "issuedAt": "2026-11-25T13:51:18.000Z",
+  "expiresAt": "2026-12-02T13:51:18.000Z",
+  "officialPinnedSignatureVerified": true,
+  "sourceCommit": "410542115af3c7612daaed8b622cbce8300d5089",
+  "evoworkCommit": "8945349482a59e03a05bbb6aa16672e944ce59b5",
+  "itemCounts": {
+    "skill": 34,
+    "expert": 31,
+    "connector": 9
+  },
+  "total": 74,
+  "added": 36,
+  "originalPackagesUnchanged": 38,
+  "uiInstalledPackagesMatch": 36,
+  "realModelBusinessTrialsPerformed": false,
+  "reason": "真实模型测试环境未提供凭据；不将安装与协议验证计为模型质量验证。",
+  "packages": [
+    {
+      "kind": "connector",
+      "id": "chinaamc-finance-data",
+      "version": "1.0.0",
+      "sha256": "6f2574cac70e6381149e52605113d1b915f767ec049cf8bd148c4e4ee3fc6829",
+      "size": 1240,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "connector",
+      "id": "efunds",
+      "version": "1.0.0",
+      "sha256": "579b1154380d59cd90994ace94cecc546718300793b4c9f2c09562efa5273413",
+      "size": 1710,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "connector",
+      "id": "fenxiang-ai-shopping",
+      "version": "1.0.0",
+      "sha256": "d87be8116549c79dc68282e3d5b5fbf59791b887b9504d35b3c392daf3011f95",
+      "size": 1243,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "connector",
+      "id": "huize-insurance-product-recommendation",
+      "version": "1.0.0",
+      "sha256": "7dfb8fefc05274dd79043ed43c0394a9e3c35c6188299c85634be9c25605b768",
+      "size": 1265,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "connector",
+      "id": "kuka-mcp",
+      "version": "1.0.0",
+      "sha256": "839752392b28742af8a301b03879e4d0dd9201d76d33a39d3032b127f035cbbd",
+      "size": 1242,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "connector",
+      "id": "mergerinfo",
+      "version": "1.0.0",
+      "sha256": "908b6851f8ba67e0d51107f6c13a99ac01a3650594e8028832bda9ee66379c87",
+      "size": 1244,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "connector",
+      "id": "oneaix-sea-rate-connector",
+      "version": "1.0.0",
+      "sha256": "3f17908338e455b9460d0cc0861db685b671f81ab10852376144ac28782ad503",
+      "size": 1719,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "connector",
+      "id": "xq-fund-data",
+      "version": "1.0.0",
+      "sha256": "ac62e9e18410fc065a5c46c3339e335b13e6e5d8a32dc1006f4025b3719119cd",
+      "size": 1706,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "connector",
+      "id": "youzan-content-search",
+      "version": "1.0.0",
+      "sha256": "a736e43057861a0c552f41ebe2920c2bd7c2b527e48a4c4cf19c42a003d69077",
+      "size": 1703,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "accessibility-auditor",
+      "version": "1.0.1-evowork.1",
+      "sha256": "c27fd502fb3e5cd5f93fc7dffa2620c12453ef08f5caca3db946758baefb4566",
+      "size": 8147,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "accounts-payable-agent",
+      "version": "1.0.0-evowork.1",
+      "sha256": "4d2887014504e3c9f4a8b2a2c12ca67422d67c7bb9127da2e0fa82f2056373e7",
+      "size": 4917,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "ai-engineer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "fd4aec5238d36fc9e3d22b8603503e1807257486c809c06af26fb1a985ee817c",
+      "size": 5087,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "backend-architect",
+      "version": "1.0.0-evowork.1",
+      "sha256": "a930166a41b0dc348f75363d4c2b73329e33e1e1d7939fb55e3f3bad8986c17b",
+      "size": 6545,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "bilibili-content-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "6263beec46395a49e77ff41618b63d1ff05682796b0aa3c97edee8249af4ed99",
+      "size": 7495,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "brand-guardian",
+      "version": "1.0.0-evowork.1",
+      "sha256": "d303dbccab4f14510ab706dd00725b43b2163fa9a0d35fceac3702a694b42bfd",
+      "size": 6191,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "compliance-auditor",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9f1465dc407b9c277b3e5b840144b99d52af4283ab1c2b78dba43bfb7cc25d3f",
+      "size": 5188,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "content-creator",
+      "version": "1.0.0-evowork.1",
+      "sha256": "6db9358cd375902c8ef720482895dafa24c57bb92a5a6a6ef28cd8633a07971a",
+      "size": 3276,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "corporate-training-designer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "c1400d9b59e9387d9b4f7f849e04a5c98b1e2d72908ac1d51ab74415a2620465",
+      "size": 8098,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "data-engineer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "426e1beaf8d6ea282f1fbc491be8cb648bfa9edff726c59c139d1a9b71ed8d4d",
+      "size": 9179,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "deal-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "ac85fda47f9ddbe83ce246ef05f37952ae224fc3eb4bdb4df6081ac8b8a1849b",
+      "size": 7572,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "discovery-coach",
+      "version": "1.0.0-evowork.1",
+      "sha256": "e43e3b44eb34d5bf13fe6c27c1b08084a96860c1a23393e8ccb969ba79aa1c36",
+      "size": 8047,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "douyin-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "f2bd3049e1ed4c06de80ab62c97b2d2b5f983cad9748131ae72fda2222f71ba5",
+      "size": 5333,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "evidence-collector",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9b00361a0c1281f8aad77123abeea442715b72e48434765c71eaa2eb5c6b38c9",
+      "size": 5518,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "executive-summary-generator",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9cb205ed841fdeadb9d148865a3e47c94c2ba9265f70ccf5b9a60736e62ec9a8",
+      "size": 5672,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "frontend-developer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "83d7f095c21b24413d3d1ca1eeae9eff820b5debf4b88a33cd3fc02ea25fa72c",
+      "size": 6375,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "growth-hacker",
+      "version": "1.0.0-evowork.1",
+      "sha256": "5b072d6587ef7cfe2b363f7686ff52459d31b204aecf46037d1cc786fb7600b6",
+      "size": 3287,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "outbound-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "c141e96365eb8187cb7400ce76eb01586500e8c4ae2ad80f025d097563b52778",
+      "size": 7111,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "project-shepherd",
+      "version": "1.0.0-evowork.1",
+      "sha256": "ebc0af3895f7c35ae252ec3ec6944f5930bc3809e87fc122b3cc9caafbb577f3",
+      "size": 5487,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "proposal-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "3fa8fce3f9b94f4ef5212f8f9858ff037cd9c23d978254c97945bb6627c24cbf",
+      "size": 7713,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "reality-checker",
+      "version": "1.0.0-evowork.1",
+      "sha256": "110807c977691e1db88dc96c133a925deb4a2503ad8a64f6a8d0a7944bd6cf6b",
+      "size": 5926,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "sales-pipeline-analyst",
+      "version": "1.0.0-evowork.1",
+      "sha256": "b1b0e5a2467cb222b1e9259197f0275f0dd7de7db60625c525baf0cf20ce372d",
+      "size": 8784,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "short-video-editing-coach",
+      "version": "1.0.0-evowork.1",
+      "sha256": "37f30fef540c3f4eb04abcafcdb2a110383d96fa8646a8429d34a72efcab59de",
+      "size": 15181,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "social-media-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "895856b6abc10c6dd8140d56261cc598e90f78616787b8c0d8a2e6d0347d50df",
+      "size": 4818,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "software-architect",
+      "version": "1.0.0-evowork.1",
+      "sha256": "0d7d1e1cd71642b1295ec031b6a5dc82f8c0d6f4c51271fa7c43be4ca113da2c",
+      "size": 4913,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "studio-producer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9ce55800621dacfde010257f020d4f15f7fbe40493fa510274b8b56f56dec1e5",
+      "size": 5479,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "supply-chain-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "f69f6f250e12d239aff728d0c4275fdc4a05ab01138d8273c70382a901720bb3",
+      "size": 14121,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "threat-detection-engineer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "595f3a0406a3ed869714fc3e9bbcdea61e1bf80ce8ff93bd3c37ea0772ddcbec",
+      "size": 11667,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "expert",
+      "id": "trend-researcher",
+      "version": "1.0.0-evowork.1",
+      "sha256": "2b038a5c4a17e786e443c4e44c3ef89081377c787bd8f3cc4c0714d2fb7e1fdd",
+      "size": 6010,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "ui-designer",
+      "version": "1.0.0-evowork.1",
+      "sha256": "90a1505bd3083914a87d2a9e796150961126f39c9e56e0425b86f20c02560917",
+      "size": 7083,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "expert",
+      "id": "zhihu-strategist",
+      "version": "1.0.0-evowork.1",
+      "sha256": "1e1068b23481904f17385d8c8f10d727944649b733faa1b6d54f5dbd562a23b9",
+      "size": 6435,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "academic-citation-manager",
+      "version": "1.0.0-evowork.2",
+      "sha256": "fde844d3931ef94848579a2a0541801b21c3a6a2a80c19865a2776a2d2fa1547",
+      "size": 38289,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "audit-support",
+      "version": "1.0.0-evowork.1",
+      "sha256": "1f124f785a8e7e402291df15cc9bf5a9d4c69810dbf1b9ac1f5b0c4082990d7c",
+      "size": 11420,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "close-management",
+      "version": "1.0.0-evowork.1",
+      "sha256": "2deaebaee412af93f21884f6b11fb5831ce51586c2b2ba36635317e5bd27f830",
+      "size": 9089,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "cn-stats",
+      "version": "1.0.0-evowork.2",
+      "sha256": "3869cc7bd611d326f0669bd79d1b1f4b7ca595e2a47109dd7261dcc24ecf3b7e",
+      "size": 2878,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "code-review",
+      "version": "1.0.0-evowork.2",
+      "sha256": "902a28512d581edf21950588af9b2305d7e8bf283c379f04b5aac747cd7257b8",
+      "size": 4637,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "codebase-design",
+      "version": "1.0.0-evowork.2",
+      "sha256": "56b3013bbaec5dfa427d5d6046c92bcd3efd43b7f1689f4bd6de2e0069a9ca9e",
+      "size": 6160,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "competitive-analysis",
+      "version": "1.0.0-evowork.1",
+      "sha256": "e3d5dc3401f8c0799421ed48e420e0e22eee1e54f22a5c4901d02df240fa8033",
+      "size": 9666,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "content-eval",
+      "version": "1.0.0-evowork.2",
+      "sha256": "2564c2b65c215753abfe07c51fe1cf061d8e03255ac8cac587b0c888ae8fef62",
+      "size": 8269,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "diagnosing-bugs",
+      "version": "1.0.0-evowork.2",
+      "sha256": "ff376b825404d6a58500c6258b61babe2f61ca86e4eef0529aca0eb59f1107e9",
+      "size": 6242,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "domain-modeling",
+      "version": "1.0.0-evowork.1",
+      "sha256": "6565568b00243cf4d5d9f1f5f49b996b0f466f7272744df44ddba9df11a8b73f",
+      "size": 5158,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "feature-spec",
+      "version": "1.0.0-evowork.1",
+      "sha256": "e6af7e2ffe191764fccbb31d51719bf1d33965c2f8c0274ba46f94c1516ae286",
+      "size": 9063,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "financial-statements",
+      "version": "1.0.0-evowork.1",
+      "sha256": "8bcfb5aba926549d2fbf37067b2766bce77779eeafb4b39907c51c9a7633430f",
+      "size": 9189,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "grill-me",
+      "version": "1.0.0-evowork.1",
+      "sha256": "4c3ccc3ae53d68bc42266963f38a213e78db792d018123c4e3a75427d77305e9",
+      "size": 1567,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "handoff",
+      "version": "1.0.0-evowork.1",
+      "sha256": "83136dcacdd6279a1cb6b17f7a378809b151736f242cb1068bb31bda198d3cb3",
+      "size": 1952,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "implement",
+      "version": "1.0.0-evowork.1",
+      "sha256": "0779f2f23ee5978a9bc925045dc353efb2e2fdfea578476826cf15652d311a83",
+      "size": 1776,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "improve-codebase-architecture",
+      "version": "1.0.0-evowork.1",
+      "sha256": "1bb942106ae16871bd6bc8910c8bb5973e163efa874790febf05063011f7a71b",
+      "size": 7505,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "journal-entry-prep",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9bfcc566a2fa65b50485f635948554cc236f41f93cdc928586a92cc85c78f0ca",
+      "size": 8465,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "metrics-tracking",
+      "version": "1.0.0-evowork.1",
+      "sha256": "fbe907aa686f06d318a9389836b542aee8289a874f2caec1627845913c00073e",
+      "size": 10762,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "open-kimi-ppt",
+      "version": "1.2.0-evowork.2",
+      "sha256": "cf20f17a8f8621461f07a8290c4804e6fd952859a283e4d1295e7f304cbe0090",
+      "size": 463327,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "prototype",
+      "version": "1.0.0-evowork.1",
+      "sha256": "d4cdbc10dbfb2f77d37796d1f56a894c46a2c3cd1d6a4e8ac5b5798cdcaf519a",
+      "size": 8086,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "reconciliation",
+      "version": "1.0.0-evowork.1",
+      "sha256": "cf4fe2c70d819b75b0cc0dc1663e39c12cf6717487bf57f819e99849c081548e",
+      "size": 8436,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "research",
+      "version": "1.0.0-evowork.1",
+      "sha256": "a0278483409b592d65caafcf763d51ce4966ac2c800c54ed60e91eb64c6125e9",
+      "size": 3631,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "research-report",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9a2c86029a67a643ea75c197ddf78e048d03014f61e110a44ae2cbadc6133514",
+      "size": 3442,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "roadmap-management",
+      "version": "1.0.0-evowork.1",
+      "sha256": "c19b7489bf3270b269553ff43b47bf4c7a0b710f2f2b834a3e98389ffdad5b9d",
+      "size": 8910,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "stakeholder-comms",
+      "version": "1.0.0-evowork.1",
+      "sha256": "9d84561405342c74de57138462063be9ab8f2766c23fe9fa0cafa0da95afe8dc",
+      "size": 9801,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "tdd",
+      "version": "1.0.0-evowork.2",
+      "sha256": "e6933c479e5c1ca57218f9e9ad2590b7fad9e1a526d575f7f17d36fb4dbeffc3",
+      "size": 4777,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "teach",
+      "version": "1.0.0-evowork.1",
+      "sha256": "ad583b336734864836cd968754b5f8dcb22d14091f6b67087710e73f34c3db65",
+      "size": 9075,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "to-spec",
+      "version": "1.0.0-evowork.1",
+      "sha256": "c7264dd948c0ffd4abd81e1a537b4cc601f24e012c3fc839ae15af1e63f3bbb2",
+      "size": 2885,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "to-tickets",
+      "version": "1.0.0-evowork.1",
+      "sha256": "196c89b82b2f769a8c55c170741485b1c63b2ef36ccaa5293a4a51ac55ec477f",
+      "size": 4137,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "triage",
+      "version": "1.0.0-evowork.1",
+      "sha256": "2bab228ca0818089a30c0e2bfcd779bffd3a3bdb9c841e54bc7bf9815b6b9a7f",
+      "size": 9147,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "user-research-synthesis",
+      "version": "1.0.0-evowork.1",
+      "sha256": "59417b55c4c19909e24e38ace217d6f790adf57b62c787d65027d1aa16512e65",
+      "size": 9904,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "variance-analysis",
+      "version": "1.0.0-evowork.1",
+      "sha256": "5d769eb7906b26c775b86a8d5f7c3f1929f7ecafcf5cc0fc7b690b95a78bbeb6",
+      "size": 9845,
+      "downloadedAndUnpacked": true,
+      "matchesInstalledPackage": true
+    },
+    {
+      "kind": "skill",
+      "id": "web-perf",
+      "version": "1.0.0-evowork.2",
+      "sha256": "7e38e80135e0a1d034c2e5a0fc7eb26ee76f3fb00fde8c4977439948b475f25e",
+      "size": 9595,
+      "downloadedAndUnpacked": true
+    },
+    {
+      "kind": "skill",
+      "id": "workers-best-practices",
+      "version": "1.0.0-evowork.2",
+      "sha256": "0942f900aeba8ce2ebde66a080d7eb940023881e1d60d8a238e87d647570af41",
+      "size": 16477,
+      "downloadedAndUnpacked": true
+    }
+  ]
+}

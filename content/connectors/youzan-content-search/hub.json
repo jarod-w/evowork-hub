@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "minAppVersion": "0.6.2",
+  "promptVisible": false,
+  "transport": "http",
+  "interface": {
+    "displayName": "有赞公开内容",
+    "description": "搜索有赞公开商家案例、产品资料与行业报告，并读取来源正文。",
+    "category": "研究"
+  },
+  "license": {
+    "spdx": "MIT",
+    "upstream": "https://www.youzan.com/_next/api/mcp",
+    "modified": false
+  }
+}

@@ -1,5 +1,8 @@
 {
   "displayName": "原型验证",
   "description": "写一份用完即弃的原型，核对状态逻辑或界面是否成立。",
-  "category": "工程"
+  "category": "工程",
+  "runtimeDependencies": [
+    "office"
+  ]
 }

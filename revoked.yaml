@@ -5,4 +5,8 @@
 #   kind: skill          # 可省
 #   versions: ["<1.2.1"] # 范围：<、<=、>、>=、=，空格分隔表示 AND；* 表示全部
 #   reason: 发现诱导安装外部程序的指令
-revoked: []
+revoked:
+  - id: mergerinfo
+    kind: connector
+    versions: ["<=1.0.0"]
+    reason: 服务端 TLS 证书与域名不匹配，暂停此版本；等待服务方恢复可信 MCP 入口后重新核验。

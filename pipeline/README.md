@@ -6,7 +6,7 @@
 | 闸 | 实现 | 状态 |
 | --- | --- | --- |
 | G1 采集 | `collect.ts`：按 `sources.yaml` 签出钉死的提交到 `.work/<id>/`（不进仓库） | ✅ |
-| G2 许可 | `gates.ts` `gateLicense`：**逐个技能**判，由近到远：技能目录 LICENSE → frontmatter `license` → 插件清单 → 插件目录 LICENSE → 仓库根 | ✅ |
+| G2 许可 | `gates.ts` `gateLicense`：**逐个技能**判，由近到远：技能目录 LICENSE → frontmatter `license` → 插件清单 → 插件目录 LICENSE → 仓库根；识别 WorkBuddy 的 `.codebuddy-plugin/plugin.json` | ✅ |
 | G3 安全 | evowork `services/catalog` 的审计（规则版本见报告）；诱导安装 / 二进制拒收，P2 进人工 | ✅ |
 | G4 兼容 | `gates.ts` `gateCompat`：HF9 长度、宿主专有写法、Python import 能否由办公运行时满足、运行时装 npm 包、引用技能目录外的插件代码 | ✅ |
 | G5 试跑 | — | ⏳ H4 |
@@ -27,6 +27,8 @@ pnpm release                                      # 发版机：上传（先内�
 `publish.ts` 会把随包技能和 `promptVisible: true` 的 Hub 技能放在一起，按客户端同一套口径计算名称、简介和路径的成本。超过 128K 窗口的 2% 就让发布失败。会写文件、接管流程，或名字容易和普通请求撞上的技能，放在按需层（`promptVisible: false`）。改了 `promptVisible` 要升版本号，已安装的副本才会重装并更新按需标记。
 
 ## 收录 WorkBuddy 单人专家
+
+2026-11-25 扩充记录见 [workbuddy-expansion.md](workbuddy-expansion.md)：新增十二个技能、二十位单人专家与四个连接器，逐项固定提交和许可证；模型业务试跑的未覆盖范围也在该记录中注明。
 
 在 `content/experts/<id>/` 放经审核的 `.codebuddy-plugin/plugin.json`、清单指向的单一角色 Markdown、
 原始 `LICENSE`、`MODIFICATIONS.md` 及上游要求的 `NOTICE`。同目录的 `hub.json` 登记

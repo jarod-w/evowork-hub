@@ -1,0 +1,4 @@
+https://github.com/infometa/workbuddyskills
+commit e5ee2e42fa57a880168f5035e812dd9c78bcb62d
+path connectors/xq-fund-data/mcp.json
+endpoint https://m.xqfunds.com/qunjiet/service/mcp/workbuddy

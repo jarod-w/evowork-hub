@@ -1,0 +1,28 @@
+{
+  "name": "social-media-strategist",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "social-media-strategist",
+  "agents": [
+    "./agents/social-media-strategist.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "社交媒体策略师"
+  },
+  "displayDescription": {
+    "zh": "制定平台内容节奏、互动方案和衡量指标，依据受众与实际数据调整策略。"
+  },
+  "categoryId": "营销增长",
+  "defaultInitPrompt": {
+    "zh": "为一家企业服务公司制定月度社交媒体内容计划。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为一家企业服务公司制定月度社交媒体内容计划。"
+    },
+    {
+      "zh": "根据这些发布数据分析哪些选题值得继续投入。"
+    }
+  ]
+}

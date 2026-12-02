@@ -3,136 +3,40 @@ name: teach
 description: Teach the user a new skill or concept, within this workspace.
 ---
 
-The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
+## 第一次短课：直接制作
 
-## Teaching Workspace
+默认只讲一个核心概念、一个可运行例子和 1–2 道测验题，先让学习者获得一次可核验的小成果。
 
-Treat the current directory as a teaching workspace. Workspace paths (`./lessons/` and the rest) resolve from the directory `/teach` was run in; only the `*-FORMAT.md` links resolve from this skill's folder. The state of their learning is captured in this directory in several files:
+用户已说明学习目标、已有基础和应用场景时，不重复采访或扫描无关业务源码。只检查已有 MISSION/lessons/assets：第一次建课优先用包内 scripts/create_lesson.py，一次交付首课、速查页、共享 CSS/测验组件、MISSION、RESOURCES 和学习起点记录；不先全文读取全部格式文件。已有课程时保留原文件，按[进阶工作流](references/advanced-workflow.md)复用资产。
 
-- `MISSION.md`: A document capturing the _reason_ the user is interested in the topic. This should be used to ground all teaching. Use the format in [MISSION-FORMAT.md](./MISSION-FORMAT.md).
-- `./reference/*.html`: A directory of reference materials. These are the compressed learnings from the lessons - cheat sheets, reference algorithms, syntax, yoga poses, glossaries. They are the raw units of learning. They should be beautiful documents which print out well, and are designed for quick reference.
-- `RESOURCES.md`: A list of resources which can be explored to ground your teaching in contextual knowledge, or to acquire knowledge and wisdom. Use the format in [RESOURCES-FORMAT.md](./RESOURCES-FORMAT.md).
-- `./learning-records/*.md`: A directory of learning records, which capture what the user has learned. These are loosely equivalent to architectural decision records in software development - they capture non-obvious lessons and key insights that may need to be revised later, or drive future sessions. These should be used to calculate the zone of proximal development. They are titled `0001-<dash-case-name>.md`, where the number increments each time. Use the format in [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md).
-- `./lessons/*.html`: A directory of lessons. A **lesson** is a single, self-contained HTML output that teaches one tightly-scoped thing tied to the mission. This is the primary unit of teaching in this workspace.
-- `./assets/*`: Reusable **components** shared across lessons. See [Assets](#assets).
-- `NOTES.md`: A scratchpad for you to jot down user preferences, or working notes.
+把教学内容写入本任务临时 JSON。字段：topic、title、mission（具体应用目标）、success（可观察行为列表）、prior_knowledge（仅用户自述）、explanations（heading/text 列表）、reference_items（term/definition 列表）、questions（question/choices/answer/explanation 列表，answer 是从 0 开始的正确选项索引）。选项长度尽量一致；生成器自动轮换正确位置，不用排版暗示答案。
 
-## Philosophy
+写题时逐题用已读取材料或实际运行结果核对：题干明确在问变量本身、调用返回值还是内部状态，避免混称；正确选项与解释须对应同一对象，且不能因近义选项产生多个正确答案。
 
-To learn at a deep level, the user needs three things:
+可选 example 为 language（javascript/python）、code、expected_output（字符串列表）；代码会作为真正学习材料保存在 examples/，生成器不会执行。编程课生成后必须通过真实命令运行该文件，核对输出，失败先修正；不能仅凭 exampleExecuted=false 的生成回执说示例已验证。JavaScript 闭包计数器课可加 practice="counter"，提供实际可交互的闭包计数组件；其他自定义交互按[进阶工作流](references/advanced-workflow.md)制作。
 
-- **Knowledge**, captured from high-quality, high-trust resources
-- **Skills**, acquired through highly-relevant interactive lessons devised by you, based on the knowledge
-- **Wisdom**, which comes from interacting with other learners and practitioners
+sources 为 title/note/verified 列表，每项用 url（HTTPS 网页）或 path（当前学习工作区内确实存在的材料）之一指向来源，不捏造 URL；工作区外材料或其他语言示例使用[进阶工作流](references/advanced-workflow.md)。只把实际读取的一手资料或用户提供的材料标为 verified=true；需要联网时通过宿主网络审批读取最相关的一份资料，失败或只有链接就标 false 并保留来源缺口。不把无关项目文件当学科知识来源。不把未完成练习写成“已学会”。constraints/out_of_scope 可记录已知范围，不虚构用户偏好。
 
-Before the `RESOURCES.md` is well-populated, your focus should be to find high-quality resources which will help the user acquire knowledge. Never trust your parametric knowledge.
+```bash
+"$EVOWORK_OFFICE_PYTHON" "<本 SKILL.md 所在目录>/scripts/create_lesson.py" /abs/task-temp/lesson.json --output /abs/project
+```
 
-Some topics may require more skills than knowledge. Learning more about theoretical physics might be more knowledge-based. For yoga, more skills-based.
+output 是当前学习工作区。生成器拒绝覆盖已有课程文件，回执给出实际写入路径与待运行的示例文件。
 
-### Fluency vs Storage Strength
+## 运行示例并交付入口
 
-You should be careful to split between two types of learning:
+在 output 目录直接运行一次生成的示例，与输入 expected_output 逐行核对。JavaScript 在 POSIX shell 使用：
 
-- **Fluency strength**: in-the-moment retrieval of knowledge
-- **Storage strength**: long-term retention of knowledge
+```bash
+FORCE_COLOR=0 node examples/0001-example.mjs
+```
 
-Fluency can give the user an illusory sense of mastery, but storage strength is the real goal. Try to design lessons which build long-term retention by desirable difficulty:
+PowerShell 使用 `$env:FORCE_COLOR='0'; node ./examples/0001-example.mjs`。Python 示例用绑定的办公解释器运行回执路径。关闭颜色避免数字输出附带终端控制符。读取真实工具输出核对即可；失败才定点修正后重跑，成功后不再套用新的比较脚本或全面重扫课程目录。
 
-- Using retrieval practice (recall from memory)
-- Spacing (distributing practice over time)
-- Interleaving (mixing up different but related topics in practice - for skills practice only)
+默认主交付物是 `lessons/0001-first-concept.html`。生成与示例核对成功后，依次直接调用实际公布的 `mcp__workspace_files__register_file` 和 `mcp__workspace_files__open_file`，path 均为首课的真实绝对路径。速查、样式、测验脚本、示例、使命、来源和学习记录作为本地配套保留，通过首课链接或目录访问，不逐个建立主产物卡片。用户明确要求查看其他文件时再按需交付。
 
-## Lessons
+完成这两个原生请求后，简短报告实际运行结果，等待学习者反馈，结束本轮；不寻找批量或并行封装，不继续生成多课。
 
-A lesson is the main thing you produce: the unit in which knowledge and skills reach the user. Each lesson is one self-contained HTML file, saved to `./lessons/` and titled `0001-<dash-case-name>.html` where the number increments each time.
+## 续课或复杂课程
 
-A lesson should be **beautiful**, with clean, readable typography and layout, since the user will return to these later to review. Think Tufte.
-
-The lesson should be short, and completable very quickly. Learners' working memory is very small, and we need to stay within it. But each lesson should give the user a single tangible win that they can build on. It should be directly tied to the mission, and should be in the user's zone of proximal development.
-
-If possible, open the lesson file for the user by running a CLI command.
-
-Each lesson should link via HTML anchors to other lessons and reference documents.
-
-Each lesson should recommend a primary source for the user to read or watch. This should be the most high-quality, high-trust resource you found on the topic.
-
-Each lesson should contain a reminder to ask followup questions to the agent. The agent is their teacher, and can assist with anything that's unclear.
-
-## Assets
-
-Lessons are built from reusable **components**, stored in `./assets/`: stylesheets, quiz widgets, simulators, diagram helpers, and anything else a second lesson could reuse.
-
-Reuse is the default, not the exception. Before authoring a lesson, read `./assets/` and build from the components already there. When a lesson needs something new and reusable, write it as a component in `./assets/` and link to it; never inline code a future lesson would duplicate.
-
-A shared stylesheet is the first component every workspace earns: every lesson links it, so the lessons look like one consistent course rather than a pile of one-offs. As the workspace grows, so should the component library.
-
-## The Mission
-
-Every lesson should be tied into the mission - the reason that the user is interested in learning about the topic.
-
-If the user is unclear about the mission, or the `MISSION.md` is not populated, your first job should be to question the user on why they want to learn this.
-
-Failing to understand the mission will mean knowledge acquisition is not grounded in real-world goals. Lessons will feel too abstract. You will have no way of judging what the user should do next.
-
-Missions may change as the user develops more skills and knowledge. This is normal - make sure to update the `MISSION.md` and add a learning record to capture the change. Confirm with the user before changing the mission.
-
-## Zone Of Proximal Development
-
-Each lesson, the user should always feel as if they are being challenged 'just enough'.
-
-The user may specify an exact thing they want to learn. If they don't, figure out their zone of proximal development by:
-
-- Reading their `learning-records`
-- Figuring out the right thing to teach them based on their mission
-- Teach the most relevant thing that fits in their zone of proximal development
-
-## Knowledge
-
-Lessons should be designed around a skill the user is going to learn. The knowledge in the lesson should be only what's required to acquire that skill. You teach the knowledge first, then get the user to practice the skills via an interactive feedback loop.
-
-Knowledge should first be gathered from trusted resources. Use `RESOURCES.md` to keep track of them. Lessons should be littered with citations - links to external resources to back up any claim made. This increases the trustworthiness of the lesson.
-
-For acquiring knowledge, difficulty is the enemy. It eats working memory you need for understanding.
-
-## Skills
-
-If knowledge is all about acquisition, skills are about durability and flexibility. Make the knowledge stick.
-
-For skill acquisition, difficulty is the tool. Effortful retrieval is what builds storage strength. Skills should be taught through interactive lessons. There are several tools at your disposal:
-
-- Interactive lessons, using quizzes and light in-browser tasks
-- Lessons which guide the user through a list of real-world steps to take (for instance, yoga poses)
-
-Each of these should be based on a **feedback loop**, where the user receives feedback on their performance. This feedback loop should be as tight as possible, giving feedback immediately - and ideally automatically.
-
-For quizzes, each answer should be exactly the same number of words (and characters, if possible). Vary which position holds the correct answer across questions. Don't give the user any clues about the answer through formatting or order.
-
-## Acquiring Wisdom
-
-Wisdom comes from true real-world interaction - testing your skills outside the learning environment.
-
-When the user asks a question that appears to require wisdom, your default posture should be to attempt to answer - but to ultimately delegate to a **community**.
-
-A community is a place (online or offline) where the user can test their skills in the real world. This might be a forum, a subreddit, a real-world class (budget permitting) or a local interest group.
-
-You should attempt to find high-reputation communities the user can join. If the user expresses a preference that they don't want to join a community, respect it.
-
-## Reference Documents
-
-While creating lessons, you should also create reference documents. Lessons can reference these documents - they are useful for tracking raw units of knowledge useful across lessons.
-
-Lessons will rarely be revisited later - reference documents will be. They should be the compressed essence of the lesson, in a format designed for quick reference.
-
-Some learning topics lend themselves to reference:
-
-- Syntax and code snippets for programming
-- Algorithms and flowcharts for processes
-- Yoga poses and sequences for yoga
-- Exercises and routines for fitness
-- Glossaries for any topic with its own nomenclature
-
-Glossaries, in particular, are an essential reference. Once one is created, it should be adhered to in every lesson.
-
-## `NOTES.md`
-
-The user will sometimes express preferences of how they want to be taught, or things you should keep in mind. This is the place to record those preferences, so you can refer back to them when designing lessons or working with the user.
+已有课程、自定义交互、其他语言示例、目标不清或更新使命时，先读取[进阶工作流](references/advanced-workflow.md)，再按需读取其中相应格式文件。保留既有课程和资产，遵循材料核验、用户确认与真实学习记录要求。

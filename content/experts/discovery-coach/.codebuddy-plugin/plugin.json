@@ -1,0 +1,28 @@
+{
+  "name": "discovery-coach",
+  "version": "1.0.0-evowork.1",
+  "expertType": "agent",
+  "agentName": "discovery-coach",
+  "agents": [
+    "./agents/discovery-coach.md"
+  ],
+  "license": "MIT",
+  "displayName": {
+    "zh": "销售需求访谈教练"
+  },
+  "displayDescription": {
+    "zh": "设计客户需求访谈，澄清问题、影响、决策过程和下一步，复盘信息缺口。"
+  },
+  "categoryId": "销售商务",
+  "defaultInitPrompt": {
+    "zh": "为首次客户访谈设计问题，覆盖痛点与采购流程。"
+  },
+  "quickPrompts": [
+    {
+      "zh": "为首次客户访谈设计问题，覆盖痛点与采购流程。"
+    },
+    {
+      "zh": "复盘这份销售访谈记录，找出尚未验证的需求。"
+    }
+  ]
+}
